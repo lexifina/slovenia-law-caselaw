@@ -1,0 +1,48 @@
+---
+court: "Vrhovno sodišče Republike Slovenije"
+date: 2005-09-22
+number: "Sklep I Up 83/2005"
+url: "https://www.sodnapraksa.si/dokument/vsrs/7196593"
+source: "sodnapraksa.si, zbirka sodne prakse Vrhovnega sodišča RS, baza VSRS"
+ecli: "ECLI:SI:VSRS:2005:I.UP.83.2005"
+department: "Upravni oddelek"
+registry: "VS17444"
+published: "2009-08-22"
+areas: ["CARINE", "UPRAVNI POSTOPEK"]
+keywords: ["obnova postopka", "obnovitveni razlogi", "obrazložitev odločbe"]
+legislation: ["ZUP člen 254, 254/2, 260, 260/1-5, 263, 263/1-1-2"]
+---
+
+# Vrhovno sodišče Republike Slovenije, Sklep I Up 83/2005
+
+## Jedro
+
+Odločbe tožene stranke ni mogoče odpraviti iz razloga kršitve pravil postopka zaradi pomanjkljive obrazložitve, če se je tožena stranka v svoji odločbi opredelila do vseh, za odločitev v zadevi ključnih, pritožbenih navedb.
+
+## Izrek
+
+Pritožbi se ugodi, izpodbijana sodba se razveljavi in se zadeva vrne sodišču prve stopnje, da opravi nov postopek.
+
+## Obrazložitev
+
+Z izpodbijano sodbo je sodišče prve stopnje na podlagi 3. točke 1. odstavka 60. člena Zakona o upravnem sporu (Uradni list RS, št. 50/97 in 70/2000, ZUS) ugodilo tožbi tožeče stranke in odločbo tožene stranke z dne 20.11.2002 odpravilo in zadevo vrnilo toženi stranki v ponoven postopek. Z navedeno odločbo je tožena stranka zavrnila pritožbe tožeče stranke zoper sklepe Carinskega urada NG, s katerimi je bila po uradni dolžnosti dovoljena obnova postopka uvoznega carinjenja po 1. in 5. točki 260. člena Zakona o splošnem upravnem postopku (Uradni list RS, št. 80/99 in 70/2000, ZUP).
+
+Sodišče prve stopnje v obrazložitvi izpodbijane sodbe navaja, da ne more rešiti spora, ker tožena stranka ni presodila vseh pritožbenih navedb. Po podatkih upravnih spisov je bil uveden carinski postopek po različnih carinskih deklaracijah in bila za različna rabljena vozila uporabljena preferencialna carinska stopnja na podlagi potrdil o poreklu blaga EUR 1. Carinska uprava Republike Slovenije je naknadno preverila verodostojnost priloženih potrdil pri carinskih organih Nemčije. Ti so ji sporočili, da so ponarejena, oziroma da blago nima porekla v smislu pridružitvenega sporazuma. Carinski urad NG je bil o ugotovitvah carinskih organov Nemčije obveščen konec aprila 2002, dne 29.4.2002 je z uvedbo obnove seznanil tožečo stranko in nato izdal sklepe o obnovi. Tožeča stranka je že v pritožbah zoper sklepe navajala, da je enomesečni rok za izdajo prvostopenjskega sklepa potekel že pred njegovo izdajo. Tožena stranka je bistveno kršila določbe upravnega postopka, ker ni ravnala v skladu z 2.
+
+odstavkom 254. člena ZUP, ki določa, da se morajo v obrazložitvi odločbe druge stopnje presoditi vse pritožbene navedbe. Iz izpodbijanih odločb ne izhaja, da bi presojala pritožbene navedbe glede pravočasnosti obnove postopka. V ponovnem postopku bo tožena stranka morala presoditi še pritožbene navedbe, ki se nanašajo na razloge iz 1. in 5. točke 260. člena ZUP. Obnovitveni razlog iz 5. točke 260. člena ZUP je podan, če je stranka vedela, da dejstva, na podlagi katerih je upravni organ izdal za stranko ugodno odločbo, niso resnična, pa jih je navedla z namenom, da bi organ spravila v zmoto in uspela v upravnem postopku. Tega dejstva upravna organa nista ugotavljala. Ker je potrdila, s katerimi naj bi bil carinski organ spravljen v zmoto, moral priskrbeti izvoznik in ne tožeča stranka, je po presoji sodišča prve stopnje preuranjeno stališče tožene stranke, da so verjetno izkazane okoliščine obnovitvenega razloga iz 5. točke 260. člena ZUP.
+
+Tožena stranka izpodbija sodbo sodišča prve stopnje zaradi zmotne in nepopolne ugotovitve dejanskega stanja in bistvene kršitve določb postopka v upravnem sporu. Ne strinja se s stališčem sodišča prve stopnje, da ni ravnala po 2. odstavku 254. člena ZUP. V pritožbi je tožeča stranka zgolj pavšalno navajala, da je subjektivni rok že potekel. Izpodbijana odločba vsebuje obrazložitev teka subjektivnega roka. Presodila je tudi okoliščine iz 1. točke 260. člena ZUP, in sicer v okviru pritožbenih navedb, v katerih pa ni zaslediti, da bi Carinski urad NG že pred 26. oziroma 29.4.2002 izvedel za ugotovitve carinskih organov v Nemčiji, kot to navaja sodišče prve stopnje. Ni se mogla izreči o tistih dejstvih in okoliščinah, ki jih je tožeča stranka navajala šele v tožbi (kazenske ovadbe, kolegij direktorjev v M. dne 27.2.2002, sestanek vodij posameznih sektorjev dne 20.3.2002). V zvezi z uporabo 5. točke 260. člena ZUP odgovarja, da za dovolitev obnove zadostuje, da obstoji eden od razlogov iz 260. člena ZUP.
+
+Predlaga, da pritožbeno sodišče izpodbijano sodbo spremeni, podrejeno pa da jo razveljavi in zadevo vrne sodišču prve stopnje v nov postopek.
+
+Tožeča stranka in Državni pravobranilec Republike Slovenije kot zastopnik javnega interesa na pritožbo nista odgovorila.
+
+Pritožba je utemeljena.
+
+Po presoji pritožbenega sodišča je utemeljen pritožbeni ugovor, da je sodišče prve stopnje v obravnavanem primeru bistveno kršilo določbe postopka v upravnem sporu. Sklepanje sodišča prve stopnje, da v postopku izdaje odločb tožene stranke, izpodbijanih v tem upravnem sporu, niso bile presojane pritožbene navedbe tožeče stranke v pritožbi zoper prvostopno upravno odločbo (2. odstavek 254. člena ZUP), po mnenju pritožbenega sodišča nima podlage v upravnih spisih.
+
+Iz obrazložitev v tem upravnem sporu izpodbijanih odločb tožene stranke, ki so v predloženih upravnih spisih, po presoji pritožbenega sodišča izhaja, da je tožena stranka presodila vse navedbe tožeče stranke v pritožbi zoper prvostopno upravno odločbo. Obrazložitve odločb tožene stranke namreč vsebujejo tako razloge glede pravočasnosti, kot tudi opredelitve do relevantnih pritožbenih ugovorov v zvezi z razlogom za obnovo postopka po 1. točki 260. člena ZUP. Res je, da je tožena stranka glede obnovitvenega razloga iz 5. točke 260. člena ZUP navedla le to, da je tudi ta podan, ni pa navedla razlogov. Vendar pa po presoji pritožbenega sodišča navedena kršitev, glede na to, da za obnovo postopka zadošča, da je podan en obnovitveni razlog, kar je pravilno navedla že tožena stranka, na odločitev v predmetni zadevi ne vpliva. Do dejstev in dokazov, ki jih tožeča stranka navaja šele v tožbi (kazenske ovadbe, kolegij direktorjev v M. dne 27.2.2002, sestanek vodij posameznih sektorjev dne 20.3.2002), pa se tožena stranka, ki na to utemeljeno opozarja v pritožbi zoper izpodbijano sodbo, niti ni mogla opredeliti.
+
+Glede na navedeno sodišče prve stopnje ni imelo podlage za uporabo določb 3. točke 1. odstavka in 2. odstavka 60. člena ZUS. Ker je to vplivalo na zakonitost in pravilnost odločitve, je podana bistvena kršitev določb postopka v upravnem sporu iz 2. odstavka 72. člena ZUS. Zato je pritožbeno sodišče na podlagi 74. člena ZUS pritožbi ugodilo in razveljavilo izpodbijano sodbo in zadevo vrnilo istemu sodišču, da opravi nov postopek. V novem postopku bo sodišče prve stopnje moralo po vsebini obravnavati tožbene navedbe ter upoštevati, da začne teči subjektivni rok v primeru iz 2. odstavka 263. člena ZUP (obnova postopka po uradni dolžnosti) v povezavi s 1. točko 1.
+
+odstavka 263. člena ZUP od dneva, ko za odločanje o obnovi pristojni organ zve za nova dejstva oziroma nove dokaze, pri čemer organe, pristojne za odločanje v carinskih zadevah v upravnem postopku na prvi in drugi stopnji, določa Zakon o carinski službi.
