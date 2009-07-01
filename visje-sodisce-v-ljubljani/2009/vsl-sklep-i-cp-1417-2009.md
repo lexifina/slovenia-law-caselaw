@@ -1,0 +1,48 @@
+---
+court: "Višje sodišče v Ljubljani"
+date: 2009-07-01
+number: "VSL sklep I Cp 1417/2009"
+url: "https://www.sodnapraksa.si/dokument/viso/7782585"
+source: "sodnapraksa.si, zbirka sodne prakse Vrhovnega sodišča RS, baza VISO"
+ecli: "ECLI:SI:VSLJ:2009:I.CP.1417.2009"
+department: "Civilni oddelek"
+registry: "VSL0052614"
+published: "2009-09-18"
+areas: ["CIVILNO PROCESNO PRAVO"]
+keywords: ["spor majhne vrednosti", "nelogična dokazna ocena", "bistvena kršitev določb pravdnega postopka"]
+legislation: ["ZPP člen 8, 339, 339/2, 339/2-14, 450, 450/1"]
+---
+
+# Višje sodišče v Ljubljani, VSL sklep I Cp 1417/2009
+
+## Jedro
+
+Argumentacija je nelogična do take mere, da to predstavlja absolutno bistveno kršitev določb pravdnega postopka, ker sodbe ni mogoče preizkusiti.
+
+tekst :
+
+Pritožbi se ugodi, izpodbijana sodba se razveljavi v 1. in 3. točki ter se zadeva vrne sodišču prve stopnje v novo sojenje.
+
+Odločitev o pritožbenih stroških se pridrži za končno odločbo.
+
+O b r a z l o ž i t e v :
+
+Sodišče prve stopnje je z izpodbijano sodbo odločilo, da ostane v veljavi sklep o izvršbi Okrajnega sodišča v Ljubljani opr. št. 009I/2005-10255 z dne 19.10.2005 v 1. točki izreka za glavnico 1.400,56 EUR in za zakonske zamudne obresti od različnih zneskov in različnih datumov, in v 4. točki izreka. V presežku je tožbeni zahtevek zavrnilo in toženi stranki naložilo, da mora tožeči stranki povrniti 690,70 EUR pravdnih stroškov. Odločitev sodišča prve stopnje temelji na tem, da toženi stranki ni uspelo dokazati, da je odpovedala zavarovalno pogodbo.
+
+Zoper sodbo se pritožuje tožena stranka zaradi zmotne uporabe materialnega prava in bistvenih kršitev določb postopka. Predlaga spremembo oziroma razveljavitev sodbe. Kot bistveno navaja, da sodišče prve stopnje ni podalo pravne podlage, na kateri je ugodilo predlogu za izvršbo za zapadle zavarovalne premije za čas od 1.1.2003 do 1.10.2004; sodišče ni odgovorilo, od kdaj tožeča stranka šteje zavarovalno pogodbo za prekinjeno; tožena stranka je že v ugovoru zoper sklep o izvršbi vsebinsko smiselno navedla, da je razdrla pogodbo zaradi okoliščin na strani tožeče stranke; med obravnavo se niso razčistila vsa dejstva, ki zadevajo pogodbeno razmerje; napačen je zaključek sodišča, češ da je splošno znano, da pri pošiljanju z navadno pošto lahko pride do izgube pošiljke, saj je to zunaj trditev tožeče stranke; dokazna ocena je pomanjkljiva; če sodišče verjame, da je poslala odpoved z navadno pošto, kar je bila navada, bi sodišče to moralo upoštevati.
+
+Na pritožbo je tožeča stranka odgovorila. Predlagala je zavrnitev pritožbe.
+
+Pritožba je utemeljena.
+
+Sodbe ni mogoče preizkusiti, to pa predstavlja absolutno bistveno kršitev določb pravdnega postopka po 14. točki 2. odstavka 339. člena Zakona o pravdnem postopku – ZPP. Pritožbeno sodišče je zato pritožbi ugodilo in zadevo vrnilo sodišču prve stopnje, ki bo o stvari moralo ponovno odločati. Pri tem nova glavna obravnava niti ni nujna, kajti sodišče prve stopnje lahko na podlagi doslej zbranega gradiva upoštevaje v nadaljevanju navedene pomisleke o stvari ponovno odloči (1. odstavek 354. člena ZPP in 1. odstavek 450. člena ZPP).
+
+Zavrnitev tožbenega zahtevka temelji na tem, da toženi stranki ni uspelo dokazati, da je odpovedala zavarovalno pogodbo, zaradi česar mora za določeno obdobje plačati zavarovalno premijo. Sodišče prve stopnje toženki verjame, da je odpoved poslala. Verjame tudi, da se je skupaj z agentko celo oglasila pri tožeči stranki, da bi pridobila potrdilo o tem, da je tožeča stranka pošiljko prejela, vendar tožeča stranka oziroma njeni ljudje potrdila niso hoteli izdati. Kljub temu sodišče prve stopnje šteje, da prejem odpovedi ni dokazan. Pri tem v zvezi z vprašanjem dokaznega bremena glede tožeče stranke po stališču sodišča prve stopnje zadostuje njena trditev, da pošiljke ni prejela. Sodišče prve stopnje ne pojasni, pa tudi sicer iz razlogov izpodbijane sodbe ni jasno, kako naj bi in, ali, bi sploh lahko tožena stranka dokazala, da je tožeča odpoved prejela, če je bil med njima običajen način komuniciranja navadna pošta. Ocena sodišča prve stopnje je nelogična, saj sodišče prve stopnje ugotovi, da se je toženka celo oglasila pri tožeči stranki in zahtevala potrdilo o prejemu. Če se je tam oglasila zaradi potrdila, je torej tožeča stranka najkasneje tedaj zvedela, da je bila odpoved dana. Delavec tožeče stranke glede na ugotovitve sodišča prve stopnje ni dejal, da odpovedi niso prejeli, pač pa, da o tem ne dajejo potrdil. Nelogičen in nerazumen je zato zaključek sodišča prve stopnje, češ da se je pošiljka morda izgubila. Če se je, je tožeča stranka najkasneje tedaj, ko se je toženka pri njej zglasila, vedela, da je pogodba odpovedana. Že mogoče, da se je tožena stranka oglasila pri tožeči stranki zaradi prejema potrdila, ker bi naj to kazalo na dvom o tem, ali je tožeča stranka odpoved dejansko prejela (kot ugotavlja sodišče prve stopnje), vendar pa je prav dejstvo, da se je tam zglasila, bil edini način, da bi dvom odpravila. Če bi tožeča stranka tedaj odpovedi ne prejela, bi bil logičen odgovor, naj odpoved ponovno pošlje, ne pa, da o tem ne izdajajo potrdil. Očitno torej ob obisku toženke tožeča stranka ni storila nič, da bi toženki dvom o prejemu pošiljke odpravila.
+
+V povezavi s tem delom dokazne ocene se pritožba tudi utemeljeno sprašuje, ali in od kdaj tožeča stranka šteje zavarovalno pogodbo za prekinjeno in na kakšni podlagi vtožuje zavarovalne premije le za določeno obdobje. Res je, da je stvar tožeče stranke, za kakšno obdobje zahteva premije. V konkretnem primeru, ko je sporno vprašanje odstopa od pogodbe, pa je v zvezi z logičnostjo dokazne ocene pomemben tudi odgovor na vprašanje, ali, od kdaj in zakaj šteje tožeča stranka pogodbo odpovedano, če odstopne izjave ni prejela. Tudi v zvezi s tem vprašanjem je pomembno, ali je tožeča stranka toženo pred pravdo pozivala na plačilo. Tudi tu ne gre za to, da bi bil tak poziv na splošno potreben, v konkretnem primeru pa je tudi to pomembno v zvezi z vprašanjem prejema odpovedi.
+
+Nepomembno pa je, kar pritožba prav tako trdi, da naj bi šlo za razdrtje pogodbe zaradi okoliščin na strani tožeče stranke. Ni videti, kako naj bi to vplivalo na odločitev, če je bilo v postopku doslej nesporno ugotovljeno, da je bila po izteku 5-letnega roka odpoved zavarovalne pogodbe mogoča.
+
+Tako je torej glede na vse zgoraj povedano argumentacija sodišča prve stopnje v zvezi z dejanskimi ugotovitvami in dokazno oceno nerazumljiva in predvsem nelogična, zato sodbe ni mogoče preizkusiti. Ne gre torej za vprašanje dejanskega stanja, pač pa je argumentacija v taki meri nelogična, da to predstavlja absolutno bistveno kršitev določb postopka (glej II Ips 3/2006).
+
+Odločitev o pritožbenih stroških temelji na 3. točki 165. člena ZPP.
