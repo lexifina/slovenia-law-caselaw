@@ -1,0 +1,48 @@
+---
+court: "Upravno sodišče Republike Slovenije"
+date: 2013-05-15
+number: "sodba II U 352/2012"
+url: "https://www.sodnapraksa.si/dokument/uprs/8330588"
+source: "sodnapraksa.si, zbirka sodne prakse Vrhovnega sodišča RS, baza UPRS"
+ecli: "ECLI:SI:UPRS:2013:II.U.352.2012"
+department: "Upravni oddelek"
+registry: "UM0011514"
+published: "2014-09-24"
+areas: ["JAVNI USLUŽBENCI", "UPRAVNI POSTOPEK", "ZDRAVSTVENA DEJAVNOST"]
+keywords: ["obrazložitev odločbe", "oprostitev opravljanja strokovnega izpita", "strokovni izpit", "zdravstveni delavec", "pogoji za oprostitev opravljanja izpita"]
+legislation: ["ZUP člen 214", "ZZDej člen 64", "Pravilnik o pripravništvu in strokovnih izpitih zdravstvenih delavcev in zdravstvenih sodelavcev na področju zdravstvene dejavnosti člen 30, 30/3"]
+---
+
+# Upravno sodišče Republike Slovenije, sodba II U 352/2012
+
+## Jedro
+
+V obrazložitvi izpodbijane odločbe tožena stranka ni navedla dejstev in okoliščin, ki so narekovale zavrnitev tožničinega predloga oziroma ni navedla dokazov za oceno, da tožnica ne izpolnjuje pogojev iz tretjega odstavka 30. člena Pravilnika o pripravništvu in strokovnih izpitih zdravstvenih delavcev in zdravstvenih sodelavcev na področju zdravstvene dejavnosti za oprostitev opravljanja strokovnega izpita. Brez navedbe za odločitev pomembnih dejstev pa sodišče ne more preizkusiti pravilnosti in zakonitosti odločitve v izpodbijani odločbi.
+
+## Izrek
+
+Tožbi se ugodi, odločba Ministrstva za zdravje, Direktorata za zdravstveno varstvo, št. 6040-470/2012-2 z dne 19. 6. 2012 se odpravi in se zadeva vrne istemu organu v ponovni postopek.
+
+Tožena stranka je dolžna tožeči stranki povrniti stroške tega postopka v znesku 420,00 EUR, v roku 15 dni od vročitve te sodbe, od poteka tega roka dalje do plačila z zakonskim zamudnimi obrestmi.
+
+## Obrazložitev
+
+Z izpodbijano odločbo je tožena stranka odločila, da se tožnico oprosti opravljanja pripravništva za poklic diplomirani biolog v zdravstveni dejavnosti (1. točka izreka); da mora opraviti strokovni izpit iz predmetov strokovne vsebine poklicnega področja prve pomoči, socialne medicine ter osnove pravne ureditve s področja zdravstvene dejavnosti ter zdravstvenega varstva in zdravstvenega zavarovanja (2. točka izreka); da strokovni izpit opravlja pri Ministrstvu za zdravje (3. točka izreka). V obrazložitvi odločbe navaja, da je bila ministrstvu dne 7. 6. 2012 predložena dokumentacija za oprostitev opravljanja pripravništva ter strokovnega izpita za tožnico. Iz prejete dokumentacije je bilo razvidno, da je imenovana diplomirala na Biotehnični fakulteti Univerze v Ljubljani dne 24. 6. 1986 in si pridobila strokovni naslov diplomirani biolog. Delodajalec je za tožnico podal predlog za oprostitev opravljanja pripravništva ter strokovnega izpita. V skladu z določbo drugega odstavka 30. člena Pravilnika o pripravništvu in strokovnih izpitih zdravstvenih delavcev in zdravstvenih sodelavcev na področju zdravstvene dejavnosti (v nadaljevanju Pravilnik) lahko minister, pristojen za zdravje, določi obseg pripravništva in strokovnega izpita, pri čemer upošteva strokovno izobrazbo, delovne izkušnje ter področje dela. Na podlagi predložene dokumentacije je bilo ugotovljeno, da tožnica izpolnjuje vse pogoje, ki jih Pravilnik določa v zvezi z obsegom pripravništva, zato je oproščena opravljanja pripravništva, strokovni izpit pa mora opraviti v celoti in sicer iz predmetov strokovne vsebine poklicnega področja.
+
+Tožnica izpodbija odločbo tožene stranke glede 2. in 3. točke izreka. Na delovnem mestu biologa s strokovnim izpitom pri Splošni bolnišnici Maribor se je tožnica zaposlila dne 2. 4. 2002. Pred tem je bila zaposlena pri delodajalcu A., kjer je opravila pripravništvo in dne 15. 10. 1987 strokovni izpit. Od 1. 8. 2008 dalje je zaposlena kot analitik v Laboratorijski medicini I na oddelku za patologijo v UKC Maribor. V tem času se je vključevala v vse strokovne in zdravstveno vzgojne aktivnosti ter pridobivala nova funkcionalna znanja in se strokovno izpopolnjevala. To izhaja tudi iz potrdila UKC Maribor, ki je bilo priloženo njeni vlogi. V zadevi je več kot očitno, da tožnica ne izpolnjuje pogoja pripravnika, saj že več kot deset let uspešno in samostojno opravlja delo biologa v zdravstveni dejavnosti. V skladu z Zakonom o delovnih razmerjih je pripravnik tisti, ki prvič začne opravljati delo ustrezno njegovi izobrazbi. Enako predvideva Zakon o zdravstveni dejavnosti. Strokovni izpit pa so dolžni opravljati zgolj pripravniki, zato že iz tega razloga ni dolžna opravljati navedenega izpita. Odločitev tožene stranke tudi pomeni odvzem že pridobljene in priznane pravice, saj že več kot deset let samostojno dela v zdravstveni dejavnosti. Prav tako je njen delodajalec predlagal, da se jo oprosti opravljanja pripravništva in strokovnega izpita, kot to dopušča tretji odstavek 30. člena Pravilnika. Tožnica predlaga, da sodišče izpodbijano odločbo odpravi ter toženi stranki naloži povrnitev stroškov postopka.
+
+Tožena stranka je sodišču dostavila upravni spis, posebnega odgovora na tožbo pa ni podala.
+
+Tožba je utemeljena.
+
+Iz podatkov spisa je razvidno, da je tožnica dne 7. 6. 2012 pri toženi stranki vložila prošnjo za oprostitev opravljanja strokovnega izpita za zdravstvene delavce in sodelavce. Vlogi je priložila dokazila o pridobljeni strokovni izobrazbi, potrdila o izobraževanju ter mnenje delodajalca UKC Maribor. V navedenem mnenju je delodajalec toženi stranki predlagal, da tožnico oprosti opravljanja pripravništva in strokovnega izpita za univerzitetno diplomirano biologinjo.
+
+Tožena stranka je z izpodbijano odločbo le delno ugodilo tožničini prošnji, in sicer glede oprostitve opravljanja pripravništva, ne pa tudi glede oprostitve opravljanja strokovnega izpita. Pri tem se je v odločbi oprla na določbo 64. člena Zakona o zdravstveni dejavnosti (ZZDej) ter na drugi odstavek 30. člena Pravilnika. Člen 64 ZZDej določa, da zdravstveni delavci in zdravstveni sodelavci razen zdravnikov smejo samostojno opravljati delo v zdravstveni dejavnosti po končani pripravniški dobi in opravljenem strokovnem izpitu. Pravilnik pa v 30. členu med drugim določa, da delavec, ki je že opravil strokovni izpit na področju zdravstvene dejavnosti, pa si je pozneje pridobil drug poklic, mora opraviti pripravništvo in strokovni izpit za ta poklic (prvi odstavek). Obseg pripravništva in strokovnega izpita iz prejšnjega odstavka določi minister, pri čemer mora upoštevati strokovno izobrazbo, delovne izkušnje ter področje dela (drugi odstavek). Ne glede na določbo prvega odstavka tega člena minister na predlog delodajalca in na prošnjo delavca lahko delavca z odločbo oprosti opravljanja strokovnega izpita, če s svojim strokovnim delom to opravičuje (tretji odstavek).
+
+Tožnica je v vlogi za oprostitev opravljanja strokovnega izpita navedla, da že od leta 2002 samostojno opravlja delo v zdravstveni dejavnosti kot analitik v laboratorijski medicini. Prav tako je zatrjevala, da se je ves čas strokovno izpopolnjevala, o čemer je tudi predložila določena potrdila. Enako je delodajalec v mnenju navedel, da je tožnica ob delu pridobivala nova funkcionalna znanja in se strokovno izpopolnjevala, zaradi česar je tudi sam predlagal, da se jo oprosti opravljanja pripravništva in strokovnega izpita za univerzitetno diplomirano biologinjo.
+
+V skladu s tretjim odstavkom 30. členom Pravilnika lahko minister za zdravje delavca oprosti opravljanja strokovnega izpita, če s svojim strokovnim delom to opravičuje. Tožnica je v svoji vlogi (enako tudi sedaj v tožbi) zatrjevala, da navedeni pogoj za oprostitev opravljanja strokovnega izpita izpolnjuje, kar je dokazovala s predloženimi dokazili in mnenjem delodajalca. Tožena stranka pa se do navedenih okoliščin, ki pa so v zadevi bistvene za odločitev, sploh ni opredelila, temveč je le navedla, da mora strokovni izpit opraviti v celoti ter določila obseg strokovnega izpita.
+
+Po določbi 214. člena Zakona o splošne upravnem postopku (ZUP) mora organ, ki odloča o kakšni pravici ali obveznosti stranke, v obrazložitvi odločbe med drugim tudi poleg kratke obrazložitve strankinega zahtevka navesti ugotovljeno dejansko stanje, dokaze, na katero je to oprto, razloge, ki so bili odločilni za presojo dokazov, pravne predpise in razloge, ki jih glede na dejansko stanje narekuje odločitev v izreku odločbe ter razloge, zakaj ni bilo ugodeno kakšnemu zahtevku stranke. V obrazložitvi izpodbijane odločbe pa tožena stranka ni navedla dejstev in okoliščin, ki so narekovale zavrnitev tožničinega predloga oziroma ni navedla dokazov za oceno, da tožnica ne izpolnjuje pogojev iz tretjega odstavka 30. člena Pravilnika za oprostitev opravljanja strokovnega izpita. Brez navedbe za odločitev pomembnih dejstev pa sodišče ne more preizkusiti pravilnosti in zakonitosti odločitve v izpodbijani odločbi. Po določbi drugega odstavka 237. člena ZUP gre za bistveno kršitev pravil upravnega postopka, če se odločba ne da preizkusiti. Zaradi navedenega je sodišče tožbi ugodilo in izpodbijano odločbo odpravilo na podlagi 3. točke prvega odstavka 64. člena Zakona o upravnem sporu (ZUS-1) ter zadevo vrnilo toženi stranki v ponoven postopek. V ponovnem postopku se bo morala tožena stranka opredeliti do navedb tožnice, da izpolnjuje pogoje za oprostitev opravljanja strokovnega izpita v celoti ter se tudi opredeliti do predloženih dokazov.
+
+Ker je sodišče tožbi ugodilo, je tožnica v skladu z določbo tretjega odstavka 25. člena ZUS-1 upravičena do povrnitve stroškov postopka v pavšalnem znesku, ki po določbi 3. člena Pravilnika o povrnitvi stroškov tožniku v upravnem sporu znaša 350,00 EUR (in DDV), glede na to, da je bila zadeva rešena na seji in je tožnico v postopku zastopal pooblaščenec, ki je odvetnik.
