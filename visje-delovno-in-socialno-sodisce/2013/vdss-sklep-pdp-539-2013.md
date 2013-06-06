@@ -1,0 +1,41 @@
+---
+court: "Višje delovno in socialno sodišče"
+date: 2013-06-06
+number: "VDSS sklep Pdp 539/2013"
+url: "https://www.sodnapraksa.si/dokument/vdss/8134401"
+source: "sodnapraksa.si, zbirka sodne prakse Vrhovnega sodišča RS, baza VDSS"
+ecli: "ECLI:SI:VDSS:2013:PDP.539.2013"
+department: "Oddelek za individualne in kolektivne delovne spore"
+panel: "Samo Puppis (preds.), Jelka Zorman Bogunovič (poroč.), Sonja Pucko Furman"
+registry: "VDS0010527"
+published: "2013-09-05"
+areas: ["DELOVNO PRAVO"]
+keywords: ["zavrženje tožbe", "prepozna pritožba", "rok za vložitev pritožbe"]
+legislation: ["ZPP člen 333, 343, 343/1, 343/2", "ZDSS-1 člen 19"]
+---
+
+# Višje delovno in socialno sodišče, VDSS sklep Pdp 539/2013
+
+## Jedro
+
+Pritožbeni rok je zakonsko določen prekluzivni rok, ki ga sodišče ne more podaljševati.
+
+## Izrek
+
+Pritožba se zavrne in se potrdi izpodbijani sklep sodišča prve stopnje.
+
+## Obrazložitev
+
+Sodišče prve stopnje je z izpodbijanim sklepom zavrglo pritožbo.
+
+Zoper navedeni sklep se pravočasno z laično pritožbo pritožuje tožena stranka. Navaja, da pritožbo vlaga kot zaprosilo za podaljšanje subjektivnega roka 15 dni na objektivni rok 30 dni za vložitev pritožbe in predlaga, da se sklep odpravi (pravilno: razveljavi).
+
+Pritožba ni utemeljena.
+
+Pritožbeno sodišče je preizkusilo izpodbijani del sklepa v mejah uveljavljanih pritožbenih razlogov, pri čemer je v skladu z določbo drugega odstavka 350. člena Zakona o pravdnem postopku (ZPP, Ur. l. RS, št. 26/99 in nadalj.) v zvezi s prvim odstavkom 366. člena ZPP po uradni dolžnosti pazilo na bistvene kršitve določb postopka, navedene v drugem odstavku 350. člena ZPP in na pravilno uporabo materialnega prava. Pri tem preizkusu je ugotovilo, da sodišče prve stopnje ni storilo nobene bistvene kršitve določb postopka, na katere pazi pritožbeno sodišče po uradni dolžnosti, odločitev pa je tudi materialnopravno pravilna.
+
+Sodišče prve stopnje je pritožbo tožene stranke zoper sodbo opr. št. Pd 306/2012 z dne 6. 11. 2012 kot prepozno zavrglo. Na podlagi vročilnice je ugotovilo, da je bila sodba toženi stranki vročena 27. 2. 2013, ta pa je pritožbo vložila 27. 3. 2013. Skladno z določbo 333. člena ZPP, ki se na podlagi 19. člena Zakona o delovnih in socialnih sodiščih (ZDSS-1, Ur. l. RS, št. 2/2004 in naslednji) uporablja v postopku pred delovnimi sodišči, je rok za vložitev pritožbe zoper sodbo, izdano na prvi stopnji, petnajst dni od dneva vročitve sodbe, če zakon ne določa drugega roka. Pritožba je prepozna, če je bila vložena po preteku tega roka (2. odstavek 343. člena ZPP). Prepozno ali nedovoljeno pritožbo pa skladno s 1. odstavkom 343. člena ZPP s sklepom zavrže predsednik senata.
+
+Pritožbeno sodišče se z odločitvijo sodišča prve stopnje v celoti strinja. Pritožba tožene stranke pa je neutemeljena, saj je pritožbeni rok zakonsko določen prekluzivni rok, ki ga sodišče ne more podaljševati.
+
+Glede na navedeno je pritožba tožene stranke neutemeljena, zato jo je pritožbeno sodišče zavrnilo in potrdilo izpodbijani sklep sodišča prve stopnje (2. točka 365. člena ZPP).
