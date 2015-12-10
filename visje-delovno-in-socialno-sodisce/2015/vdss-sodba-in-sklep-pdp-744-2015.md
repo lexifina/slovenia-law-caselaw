@@ -1,0 +1,59 @@
+---
+court: "Višje delovno in socialno sodišče"
+date: 2015-12-10
+number: "VDSS sodba in sklep Pdp 744/2015"
+url: "https://www.sodnapraksa.si/dokument/vdss/8593068"
+source: "sodnapraksa.si, zbirka sodne prakse Vrhovnega sodišča RS, baza VDSS"
+ecli: "ECLI:SI:VDSS:2015:PDP.744.2015"
+department: "Oddelek za individualne in kolektivne delovne spore"
+panel: "Samo Puppis (preds.), Valerija Nahtigal Čurman (poroč.), dr. Martina Šetinc Tekavc"
+registry: "VDS0015450"
+published: "2016-09-19"
+areas: ["DELOVNO PRAVO"]
+keywords: ["izredna odpoved pogodbe o zaposlitvi", "odsotnost z dela", "kršitev obveznosti obveščanja delodajalca", "zagovor pred odpovedjo"]
+legislation: ["ZDR-1 člen 85, 85/2, 110, 110/1, 110/1-4", "ZDR člen 85, 85/2, 111, 111/1, 111/1-3"]
+---
+
+# Višje delovno in socialno sodišče, VDSS sodba in sklep Pdp 744/2015
+
+## Jedro
+
+Tožena stranka bi morala tožniku zagotoviti pravico do zagovora, saj je tožnik navajal, da je bil po izteku bolniškega staleža v pričakovanju, da bo bolniški stalež podaljšal zaradi svojih zdravstvenih razlogov, to pa je povedal tudi sodelavcem in svojemu nadrejenemu. Ker tožena stranka tožniku ni omogočila zagovora, je podana izredna odpoved nezakonita.
+
+## Izrek
+
+I. Pritožbi se ugodi in se izpodbijana sodba:
+
+- delno spremeni tako, da se ugotovi, da je izredna odpoved pogodbe o zaposlitvi, sklenjene dne 14. 9. 2011, nezakonita
+
+- v preostalem nespremenjenem delu pa se razveljavi in se zadeva v tem obsegu vrne sodišču prve stopnje v novo sojenje.
+
+II. Pritožbeni stroški so nadaljnji stroški postopka.
+
+## Obrazložitev
+
+1. Sodišče prve stopnje je zavrnilo tožbeni zahtevek, ki se glasi:
+
+„Izredna odpoved pogodbe o zaposlitvi z dne 14. 9. 2011 je nezakonita in se razveljavi. Tožeči stranki delovno razmerje ni prenehalo in še traja. Tožena stranka je dolžna tožečo stranko pozvati nazaj na delo in ji priznati vse pravice in obveznosti iz delovnega razmerja za čas od prenehanja delovnega razmerja dalje. Tožena stranka je dolžna tožeči stranki izplačati vse mesečne plače za čas od nezakonitega prenehanja pogodbe o zaposlitvi do vrnitve na delo, v višini plače pred prenehanjem pogodbe o zaposlitvi, z upoštevanimi zakonskimi povečanji plače, tako da od bruto plače za tožečo stranko odvede davke in prispevke, neto znesek pa izplača na račun tožeče stranke skupaj z zakonskimi zamudnimi obrestmi od zapadlosti posamezne plače v plačilo dalje do plačila.“
+
+2. Tožnik vlaga pravočasno pritožbo zoper sodbo zaradi bistvene kršitve določb postopka, zmotne uporabe materialnega prava ter zmotno ugotovljenega dejanskega stanja ter pritožbenemu sodišču predlaga, da pritožbi ugodi in izpodbijano sodbo spremeni tako, da tožbenemu zahtevku tožnika ugodi, toženi stranki pa naloži plačilo sodnih stroškov (prve in druge stopnje), podrejeno pa da sodbo razveljavi in zadevo vrne v ponovno odločanje sodišču prve stopnje. Tožnik je svoje pravno varstvo in zahtevek temeljil na kršitvi določil 2. odstavka 85. člena ZDR-1, to je na pravici do zagovora. Tožena stranka mu zagovora pred odpovedjo ni omogočila, ampak mu je zgolj podala odpoved. Sodišče je štelo, da glede na ugotovljeno dejansko stanje izredna odpoved ni nezakonita zgolj zaradi tega, ker tožnik ni bil vabljen na zagovor. V obrazložitvi je zapisalo, da je glede na opisane okoliščine bilo od tožene stranke neupravičeno pričakovati, da tožniku zagovor omogoči. Iz obrazložitve izhaja, da so te okoliščine, zaradi katerih je bilo od toženca neupravičeno pričakovati, da toženca (pravilno: tožnika) povabi na zagovor
+
+- v tožnikovi odsotnosti od 5. 4. 2014 do 23. 4. 2015 (pravilno: 2014) in ker se ni javil na delu niti do 29. 4. 2014 ter niti do 7. 5. 2014 in
+
+- izteku subjektivnega roka za podajo izredne odpovedi.
+
+Te okoliščine niso takšne vrste, zaradi katerih bi bilo od tožene stranke neupravičeno pričakovati, da tožniku zagovor omogoči. Neutemeljeno je sklicevanje na sodbo Vrhovnega sodišča opr. št. VIII Ips 122/2013, ker ta obravnava primer, ko je delodajalec poskušal omogočiti zagovor delavcu, v primeru izpodbijane sodbe pa delodajalec ni niti poskušal omogočiti zagovora, temveč mu je omogočil le izredno odpoved. Tožnik se sklicuje na sodbo Vrhovnega sodišča Republike Slovenije opr. št. VIII Ips 301/2011, iz katere izhaja, da bi bilo neupravičeno pričakovati od delodajalca, da delavcu omogoči zagovor, če bi bil ta nedosegljiv delodajalcu. V konkretnem primeru pa delodajalec ni preveril, ali je bil delavec dosegljiv za zagovor ali ne in zaradi tega ne more izkazati, da je bil delavec za delodajalca nedosegljiv, saj v postopku ni izkazal (ne s pričami, ne z listinami), da bi večkrat neuspešno poskušal stopiti v stik z delavcem od 4. 4. 2014 do 7. 5. 2014 (preverjal je le pri lečečem zdravniku ali še koristi bolniški stalež ali ne). V skladu s sodno prakso (sodba VIII Ips 250/2007) se delodajalec pri ugotavljanju okoliščin ali je potreben zagovor ali ne, ne more sklicevati na dejstva in dokaze, ki so bili podani kot razlog za izdajo pisnega obvestila oziroma so bili že izčrpani. Tožnik priglaša pritožbene stroške postopka.
+
+3. Pritožba je utemeljena.
+
+4. Pritožbeno sodišče je preizkusilo izpodbijano sodbo v mejah uveljavljanih pritožbenih razlogov, pri čemer je v skladu z določbo drugega odstavka 350. člena Zakona o pravdnem postopku (ZPP; Ur. l. RS, št. 26/99 in nadalj.) tudi po uradni dolžnosti pazilo na bistvene kršitve določb postopka, navedene v citirani določbi in na pravilno uporabo materialnega prava. Pri tem preizkusu je ugotovilo, da je sodišče zaradi zmotne uporabe materialnega prava nepravilno in nepopolno ugotovilo dejansko stanje.
+
+5. Na podlagi izvedenih dokazov, ki jih je izvedlo sodišče z vpogledom v listinsko dokumentacijo, ki sta jo predložila tožnik in tožena stranka ter po zaslišanju tožnika ter prič A.A., B.B. in C.C., je zavrnilo tožbeni zahtevek za razveljavitev izredne odpovedi pogodbe o zaposlitvi, ki jo je tožena stranka podala iz razloga po 4. alineji 1. odstavka 110. člena Zakona o delovnih razmerjih (Ur. l. RS, št. 21/2013 - ZDR-1), to je če delavec najmanj 5 dni zaporedoma ne pride na delo, o razlogih za svojo odsotnost pa ne obvesti delodajalca, čeprav bi to moral in mogel storiti. Sodišče je ugotovilo, da se tožnik toženi stranki ni javil na delo vse od 5. 4. 2014 do 23. 4. 2014, ko je tožena stranka preverila pri osebnem zdravniku, ali je razlog odsotnosti od dela njegov bolniški stalež, in se ni javil niti do 29. 4. 2014, ko je bila podana izredna odpoved pogodbe o zaposlitvi ter niti do 7. 5. 2014. Sodišče prve stopnje je zavzelo stališče, da bi bilo v konkretnem primeru od tožene stranke neupravičeno pričakovati, da tožniku omogoči zagovor, saj je tožnik od februarja 2011 do januarja 2014 prejel osem pisnih opozoril, ter eno ustno opozorilo ter da se tožnik v svoji izpovedi do teh opozoril niti ni izjasnil. Priča B.B., vodja splošnega sektorja pri toženi stranki pa je izpovedala, da je bil tožnik žal eden izmed večkrat obravnavanih voznikov, kar štirinajst jih je bilo pri njemu, od tega je imel petkrat celo destimulacijo v skladu s pravilnikom, ostalo pa so bila pisna opozorila. Sodišče svojo odločitev obrazloži tudi, da je tožena stranka tožnika, ker o izostanku zaradi začasne odsotnosti od dela ni obvestil nadrejenih v roku 24 ur in je s tem kršil pogodbo o zaposlitvi, že 10. 3. 2014 pisno opozorila v skladu z Zakonom o delovnih razmerjih.
+
+6. V zvezi z navedenim pritožbeno sodišče izrecno navaja, da v konkretnem primeru ni šlo za redno odpoved pogodbe o zaposlitvi iz krivdnega razloga, ki jo določa 85. člen ZDR-1, torej je navajanje sodišča glede osmih pisnih opozoril, petih destimulacij povsem brezpredmetno. Za rešitev predmetne zadeve pa je relevanten 2. odstavek 85. člena ZDR-1, ki določa, da mora pred izredno odpovedjo pogodbe o zaposlitvi delodajalec delavca pisno seznaniti z očitanimi kršitvami in mu omogočiti zagovor v razumnem roku, ki ne sme biti krajši od treh delovnih dni, razen če obstajajo okoliščine, zaradi katerih bi bilo od delodajalca neupravičeno pričakovati, da delavcu to omogoči. Sodišče prve stopnje zavzame stališče, da iz razloga, ker se je bližal subjektivni rok za podajo izredne odpovedi pogodbe o zaposlitvi, ki bi ga z vročanjem vabila in izvedbo zagovora tožena stranka zamudila, tožena stranka ni bila dolžna tožniku omogočiti zagovor, sklicujoč se tudi na podobno zadevo Višjega delovnega in socialnega sodišča opr. št. Pdp 374/2014 z dne 16. 10. 2014. Pritožbeno sodišče je vpogledalo v predmetno zadevo in ugotovilo, da zadevi glede na dejansko stanje nista primerljivi. V citirani zadevi je tožnik predčasno in samovoljno zapustil delo ter izjavil, da ga ne bo več v službo, pri čemer je tožnik tudi povedal, da ne bo prišel v kadrovsko službo, ker je na poti v tujino in da bo naslednji ponedeljek (ko bo uredil to, kar je nameraval v tujini), prišel po delovno knjižico. Tožnik je tudi kasneje toženo stranko obvestil, da bo prišel le po delovno knjižico. V predmetni zadevi, pa je tožnik prišel nazaj na delo, ves čas je bil očitno dosegljiv na svojem začasnem naslovu, pri čemer tudi ne drži stališče sodišča prve stopnje, da mu tožena stranka ni bila dolžna omogočiti zagovor iz razloga, ker bi sicer lahko zamudila prekluzivni rok za podajo izredne odpovedi. Pritožbeno sodišče navaja, da navedeno stališče nima podlage v sodni praksi, pri čemer se sklicuje na odločitev Vrhovnega sodišča opr. št. VIII Ips 301/2011, kjer je Vrhovno sodišče sprejelo stališče: „Če v smislu 3. alineje 1. odstavka 111. člena ZDR delavec najmanj pet dni zaporedoma ne pride na delo, in o razlogih za svojo odsotnost ne obvesti delodajalca, čeprav bi to moral in mogel storiti, gre za trajajočo kršitev, ki traja vse dokler se delavec ne javi na delu oziroma o svoji odsotnosti delodajalca ne obvesti. Pri takšni kršitvi pa subjektivni rok za izredno odpoved ne more poteči, dokler kršitev traja.“ Torej bi tožena stranka glede na to, da je tožnik navajal, da je bil po izteku bolniškega staleža 4. 4. 2014 v pričakovanju, da bo bolniški stalež podaljšal zaradi svojih zdravstvenih razlogov, morala tožniku zagotoviti pravico do zagovora, pri čemer je tožnik tudi navajal, da je v času bolniškega staleža večkrat kontaktiral sodelavce, voznike, prav tako svojega nadrejenega prometnika C.C., in vsem da je obrazložil, da je v pričakovanju podaljšanega bolniškega staleža. Po vrnitvi na delo je tožnik šel tudi do vodje A.A. z namenom, da bi spet delal, pri čemer je tožnik predhodno tudi koristil bolniški stalež zaradi poškodbe noge, po zaključku bolniškega staleža zaradi poškodbe noge pa je tudi navajal, da je zbolel za gnojno angino in je bil prepričan, da mu bo bolniški stalež odobren.
+
+7. Glede na navedeno, pritožbeno sodišče ocenjuje, da je podana izredna odpoved tožniku z dne 29. 4. 2014 nezakonita iz razloga, ker mu tožena stranka ni omogočila zagovora, čeprav bi mu ga morala po določilih 2. odstavka 85. člena ZDR. Subjektivni rok za podajo odpovedi namreč glede na navedeno tudi ne bi potekel, saj je šlo za trajajočo kršitev. Zato je pritožbeno sodišče pritožbi tožnika v tem delu ugodilo in odločilo, da je izredna odpoved pogodbe o zaposlitvi z dne 14. 9. 2011 nezakonita (prvi stavek izreka).
+
+8. Glede ostalega dela tožbenega zahtevka pa je pritožbeno sodišče sodbo razveljavilo in zadevo vrnilo sodišču prve stopnje v ponovno odločanje, za kar je imelo pravno podlago v določilih 355. člena ZPP. V ponovljenem postopku bo moralo sodišče tako odločati o pozivu nazaj na delo in priznanju vseh pravic in obveznosti iz delovnega razmerja od prenehanja delovnega razmerja dalje ter glede izplačila mesečnih plač. Pri tem bo moralo sodišče presojati tudi navedbe tožene stranke o tem, da s tožnikom ni mogoče nadaljevati delovnega razmerja, kar tožena stranka navaja v odpovedi pogodbe o zaposlitvi.
+
+9. Pritožbeno sodišče je odločilo, da so pritožbeni stroški nadaljnji stroški postopka.
