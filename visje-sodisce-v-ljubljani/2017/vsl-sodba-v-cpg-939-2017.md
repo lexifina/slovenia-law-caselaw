@@ -1,0 +1,217 @@
+---
+court: "Višje sodišče v Ljubljani"
+date: 2017-11-16
+number: "VSL Sodba V Cpg 939/2017"
+url: "https://www.sodnapraksa.si/dokument/viso/62443"
+source: "sodnapraksa.si, zbirka sodne prakse Vrhovnega sodišča RS, baza VISO"
+ecli: "ECLI:SI:VSLJ:2017:V.CPG.939.2017"
+department: "Gospodarski oddelek"
+panel: "Tadeja Zima Jenull (preds.), dr. Marko Brus (poroč.), Magda Teppey"
+registry: "VSL00005659"
+published: "2019-03-19"
+areas: ["OBLIGACIJSKO PRAVO", "POGODBENO PRAVO", "PRAVO INTELEKTUALNE LASTNINE"]
+keywords: ["javna priobčitev fonograma", "nadomestilo za javno predvajanje fonogramov", "primerno nadomestilo", "neupravičena pridobitev", "civilna kazen po ZASP", "skupni sporazum o višini nadomestil za uporabo varovanih del iz repertoarja zavoda ipf", "exceptio illegalis", "ustaljena sodna praksa", "odstop od ustaljene sodne prakse"]
+legislation: ["URS člen 121, 125", "ZASP člen 44, 44/4, 47, 47/3, 122, 130 ,130/1, 156, 156/1, 156/2, 156/4, 157, 157/1, 157/2, 157/4, 157/6, 157/7, 157a, 157a/1, 157a/2, 157b, 157b/1, 157b/3, 157e, 157e/1, 157e/1-1, 158, 158/1, 164, 164/1, 168, 168/3", "ZKUASP člen 44, 44/4, 44/7, 47, 47/2, 53, 53/2", "ZS člen 109, 109/1", "OZ člen 74, 190"]
+---
+
+# Višje sodišče v Ljubljani, VSL Sodba V Cpg 939/2017
+
+## Jedro
+
+S tem, ko je posamezna odločba VSRS postala (odločilni) del sodne prakse, to še ne pomeni, da so nižja sodišča absolutno vezana na tako ustaljeno sodno prakso. Čeprav ustaljena sodna praksa predstavlja pomemben neformalni pravni vir, na katerega je vezano sodišče pri sprejemu svojih odločitev, je na nivo ustavno zagotovljenega jamstva dvignjena le prepoved samovoljnega odstopa od sodne prakse. Sodišče ne sme samovoljno, oziroma arbitrarno, torej brez razumne pravne obrazložitve, odstopiti od enotne in ustaljene sodne prakse. Zato imajo tudi v primeru, ko je bila sodna praksa oblikovana s strani VSRS, nižja sodišča pravico odstopiti od tako oblikovane sodne prakse, ob predpostavki, da za svojo odločitev ponudijo zadostno argumentacijo, ki nima značaja samovolje sodnika oziroma sodišča.
+
+Ustavno dopustna je tudi omejitev pogodbene svobode pri določanju primernosti tarife (drugi odstavek 157.a člena ZASP; sedaj drugi odstavek 53. člena ZKUASP).
+
+Od nezakonitega uporabnika fonogramov lahko tožeča stranka uveljavlja le odškodnino po splošnih pravilih o povrnitvi škode ali v višini nadomestila za zakonito uporabo te vrste. Hkrati pa lahko tožeča stranka ob predpostavkah iz tretjega odstavka 168. člena ZASP uveljavlja tudi civilno kazen do višine 200 % nadomestila za zakonito uporabo. Najvišji skupni znesek, ki ga lahko uveljavi nosilec pravice od kršitelja, tako ne more preseči trikratnega zneska nadomestila za zakonito uporabo. Tudi v tem primeru je po prepričanju pritožbenega sodišča potrebno pojem nadomestila za zakonito uporabo fonograma razumeti enoznačno, to je v višini, ki bi ga bila tožeča stranka upravičena zaračunavati kršitelju (toženi stranki) v primeru, da bi imela sklenjeno pogodbo o prenosu te pravice na toženo stranko.
+
+Določanje kaznovalnega učinka nadomestila, ki v bistvenem obsegu presega višino civilne kazni po tretjem odstavku 168. člena ZASP, ni skladno s predmetom urejanja skupnega sporazuma v smislu četrtega odstavka 157. člena ZASP in četrtega odstavka 44. člena ZASP.
+
+Pritožbeno sodišče vztraja pri že izraženemu stališču v predhodnih odločbah, da določbam SS 2006 (skupni sporazum), ki višino nadomestila diferencira na kriteriju (ne)sklenjenosti pogodb s tožečo stranko, s katerimi bi se toženi stranki na tako nerazumen način povečale obveznosti do tožeče stranke, ni mogoče nuditi pravnega varstva. Sklenitelji SS 2006 so s temi določbami presegli dopusten okvir urejanja, ki jim ga daje 157. člen ZASP.
+
+## Izrek
+
+I. Pritožba zoper točki II in III izreka prvostopenjske sodbe se zavrne in se izpodbijana sodba v teh delih potrdi.
+
+II. Pritožnica sama nosi svoje stroške pritožbenega postopka.
+
+## Obrazložitev
+
+1. Tožeča stranka je kolektivna organizacija, ki na temelju dovoljenja Urada za intelektualno lastnino RS kolektivno upravlja pravice proizvajalcev fonogramov in izvajalcev. Navajala je, da je tožena stranka predvajala fonograme, za predvajanje pa ni plačevala nadomestila. Tožeča stranka je trdila, da je tožena stranka kršila pravice proizvajalcev fonogramov. Menila je, da je bila tožena stranka zaradi predvajanja fonogramov obogatena, zato je od tožene stranke zahtevala plačilo denarnega zneska. Poleg tega je zahtevala tudi plačilo civilne kazni, zamudne obresti od obeh zneskov in povrnitev stroškov postopka.
+
+2. Tožena stranka na tožbo ni odgovorila.
+
+3. Prvostopenjsko sodišče je izdalo zamudno sodbo. Z njo je delno ugodilo tožbenim zahtevkom. Ugotovilo je, da je tožena stranka predvajala fonograme v gostinskem obratu Bar J. v ..., in sicer v času od oktobra 2013 do aprila na površini od 31 do 50 m2, od maja do septembra 2013 pa na površini 75 m2, skupaj 10 mesecev.
+
+4. Zahtevkom je delno ugodilo na temelju pravil o neupravičeni obogatitvi in civilni kazni. Kot temelj za izračun nadomestil je uporabilo Skupni sporazum o višini nadomestil za uporabo varovanih del iz repertoarja Zavoda IPF kot javno priobčitev pri poslovni dejavnosti" (v nadaljevanju: SS 2006)1 in ne Tarife Zavoda IPF za javno priobčitev fonogramov (v nadaljevanju: T 2005).2 Civilno kazen je prisodilo v višini 100 % od nadomestila, ki bi ga bila upravičena uveljavljati tožeča stranka.
+
+5. Zoper prvostopenjsko sodbo je vložila pritožbo tožeča stranka. V pritožbi je navedla, da naj bi bila odločitev pritožbenega sodišča v nasprotju z dvema odločbama VS RS (III Ips 141/2014 in III Ips 142/2014).
+
+6. Prvostopenjsko sodišče naj ne bi pojasnilo, zakaj se naj ne bi nadomestilo odmerilo po T 2005. Tožeča stranka naj bi že v tožbi pojasnila razloge za različne višine nadomestila. Glede tega je tudi predložila listino "Ekonomska analiza upravičenosti popustov oziroma razlik v višini nadomestila za istovrstnega uporabnika glede na operativne stroške kolektivne organizacije". Analizo je pripravil prof. dr. M. H. Prvostopenjsko sodišče naj bi napačno presodilo pravno naravo SS 2006. Njegova pravna narava naj ne bi bila javnopravna, temveč zasebnopravna. Takšno je bilo tudi pravno mnenje prof. dr. G. T. Exceptio illegalis naj bi bila zato nedopustna. Če bi bili vsi uporabniki glede cene za uporabo fonogramov izenačeni, bi bila takšna cena za kolektivno organizacijo nerentabilna in bi bila tožeča stranka takšnega sporazuma ne sklenila. Sodišče naj bi pri odmeri nadomestila ne upoštevalo, da je tožeča stranka trdila, da se fonogrami predvajajo do 24.00 ure. Neutemeljena naj bi bila tudi zavrnitev dela tožbenega zahtevka, kolikor se nanaša na plačilo DDV. Uporabo fonograma naj bi namreč davčni organ štel za prenos avtorski sorodne pravice. Tožeča stranka naj bi bila dolžna plačati DDV. Nepravilna naj bi bila odločitev o civilni kazni, ta naj bi bila odmerjena namreč prenizko.
+
+7. Nepravilna naj bi bila tudi odločitev o stroških postopka, ker naj bi prvostopenjsko sodišče ne upoštevalo nagrade za opomin pred tožbo.
+
+8. Pritožba ni utemeljena. Pritožbeno sodišče jo je zavrnilo, prvostopenjsko sodbo pa potrdilo na temelju 353. člena ZPP.
+
+I. ZAHTEVEK ZARADI PREDVAJANJA FONOGRAMOV
+
+Izoblikovana stališča sodne prakse do zastavljenega vprašanja
+
+9. Sodišče prve stopnje je z obrazložitvijo svoje odločitve glede pravne podlage za izračun nadomestila in posledično tudi civilne kazni za toženo stranko v celoti sledilo ustaljenemu stališču pritožbenega sodišča do tega vprašanja, ki ga je izrazilo v številnih svojih odločbah v zadnjih letih.3 Ob tem ne gre prezreti, da že samo število zadev, v katerih je tožeča stranka nastopala v pritožbenih postopkih, kaže na to, da gre za večje število odprtih pravnih razmerij tožeče stranke do zavezancev. V letih 2013 in 2014 je VSL odločalo v okoli 500 zadevah.
+
+10. Sodna praksa VSL je bila od februarja 2013 naprej ustaljena. Razloge je podalo najprej v obrazložitvi sodbe I Cpg 126/2013 z dne 14. 2. 2013. Tem argumentom (do katerih se bo pritožbeno sodišče dodatno opredelilo v nadaljevanju te obrazložitve) je dosledno sledilo v vseh nadaljnjih odločbah, v katerih je obravnavalo tovrstne tipske zahtevke tožeče stranke. Pritožbeno sodišče je na ta način povsem ustalilo sodno prakso glede tega vprašanja. To pa je eden od nosilnih stebrov zagotavljanja ustavne pravice do enakega varstva pravic v sodnem postopku.4 Tako ustaljeni sodni praksi pritožbenega sodišča je v celoti sledilo tudi prvostopenjsko sodišče, ki je odmero nadomestila opiralo na določila veljavnih skupnih sporazumov in ne na T 2005.
+
+11. Tožeča stranka je enotno stališče prvostopenjskega in pritožbenega sodišča do spornega materialnopravnega vprašanja resno poskušala izpodbiti z izrednim pravnim sredstvom šele na podlagi dveh revizij, ki jih je vložila na podlagi sklepov Vrhovnega sodišča RS o dopustitvi revizije III DoR 83/2014 in 84/2014-8 z dne 2. 9. 2014. Revizijsko sodišče je o revizijah odločilo s sklepoma III Ips 141/2014 in III Ips 142/2014 z dne 18. 2. 2015 (v nadaljevanju revizijski odločbi). V njih je glede spornega vprašanja uporabe podlage za obračun nadomestila uporabnikom fonogramov, ki nimajo sklenjene pogodbe s tožečo stranko, sledilo argumentaciji revidenta (tožeče stranke). Kot materialnopravno zmotno je ocenilo razlago prvostopenjskega in drugostopenjskega sodišča (v nadaljevanju nižjih sodišč) o uporabi SS 2006 za izračun nadomestila, saj bi morala uporabiti določbe T 2005.
+
+12. VSL je le v zadevi V Cpg 43/2015 z dne 26. 3. 2015 sledilo argumentaciji VSRS s sklicevanjem na materialnopravne razloge, navedene v citiranih revizijskih odločbah VSRS.
+
+Vezanost nižjih sodišč na materialnopravna stališča revizijskega sodišča
+
+13. Sodnik je pri opravljanju sodniške funkcije neodvisen. Odločati pa mora v okvirih, ki mu jih dajeta ustava in zakon (125. člen Ustave). Neodvisni so sodniki vseh stopenj, saj Ustava glede tega ne dela nobene izjeme. Posebej, ko gre za argumentacijo odločitev, ki imajo precendenčni učinek, je potrebno upoštevati tudi njen pomen za zagotavljanja pravne varnosti skozi predvidljivost sodnega odločanja.5
+
+14. Ustavna pravica do enakega varstva pravic v postopku se zagotavlja tudi skozi vlogo VSRS, da skrbi za enotno sodno prakso (1. odstavek 109. člena ZS). Največji učinek v tej smeri zagotavlja z argumentacijo odločitev v konkretnih primerih, ko z odločanjem o izrednih pravnih sredstvih usmerja sodno prakso. Na ta način njegove odločitve postajajo del ustaljene sodne prakse, k spoštovanju katere je zavezano tudi samo. Vrhovno sodišče ima pri oblikovanju sodne prakse nedvomno odločilno vlogo, saj pri tem ni vezano na stališča sodne prakse, ki so se izoblikovala pred nižjimi sodišči.6
+
+15. Vendar s tem, ko je posamezna odločba VSRS postala (odločilni) del sodne prakse, to še ne pomeni, da so nižja sodišča absolutno vezana na tako ustaljeno sodno prakso. Čeprav ustaljena sodna praksa predstavlja pomemben neformalni pravni vir, na katerega je vezano sodišče pri sprejemu svojih odločitev, je na nivo ustavno zagotovljenega jamstva dvignjena le prepoved samovoljnega odstopa od sodne prakse. Sodišče ne sme samovoljno, oziroma arbitrarno, torej brez razumne pravne obrazložitve, odstopiti od enotne in ustaljene sodne prakse.7 Zato imajo tudi v primeru, ko je bila sodna praksa oblikovana s strani VSRS, nižja sodišča pravico odstopiti od tako oblikovane sodne prakse, ob predpostavki, da za svojo odločitev ponudijo zadostno argumentacijo, ki nima značaja samovolje sodnika oziroma sodišča.
+
+16. Takšna samovolja ni podana niti v primeru, ko se s strani nižjega sodišča izkaže kot pravilno vztrajanje pri že zavzetih materialnopravnih zaključkih, ki jih je nadrejeno sodišče v ustaljeni sodni praksi opredelilo kot zmotne, v kolikor za to ponudi dodatne argumente, ki pri obravnavi precedenčnega primera niso bili izpostavljeni, oziroma se instančno sodišče do njih ni argumentirano opredelilo. Nižje sodišče sicer s tem prevzema tveganje, da bo njegovo stališče, s katerim odstopa od odločitve instančnega sodišča, skozi sistem (rednih ali izrednih) pravnih sredstev preizkušeno pred instančnim sodiščem. To pa je tudi ustavno dopusten način, preko katerega se sodna praksa lahko spreminja. Drugače povedano, tudi v primeru, ko je imelo ključno vlogo pri poenotenju sodne prakse VSRS, to ne pomeni, da so nižja sodišča dolžna slediti tej praksi. V mejah argumentirane utemeljitve lahko nižje sodišče sproži spremembo sodne prakse tudi samo. Na ta način je potrebno omogočiti, da VSRS ponovno presodi pravilnost sodne prakse, ki jo je utirilo s svojimi prejšnjimi odločbami.
+
+Nadaljnje odločanje pritožbenega sodišča v tovrstnih tipskih zadevah
+
+17. Pritožbeno sodišče se je v zadevi opr. št. V Cpg 2029/2014 z dne 17. 6. 2015 odločilo vztrajati pri že sprejetih izhodiščih iz časa pred izdajo odločb VSRS III Ips 141/2014 in III Ips 142/2014. Tožeča stranka prej navedene odločbe (opr. št. VSL V Cpg 2029/2014) ni izpodbijala pred VS RS, čeprav bi bila lahko to storila. Ker novih materialnopravnih argumentov, s katerimi je pritožbeno sodišče v precedenčni zadevi utemeljilo odstop od obeh prej navedenih odločb VS RS ni izpodbijala, je pritožbeno sodišče nadaljevalo s svojo dosedanjo ustaljeno sodno prakso. Ponovno je začelo odločati torej tako, kot je odločalo od ustalitve svoje sodne prakse februarja 2013 do izdaje obeh prej navedenih odločb VS RS.
+
+Glede narave zahtevka na plačilo nadomestila
+
+18. Podlaga tožbenemu zahtevku je v prvem odstavku 130. člena ZASP, ki določa obveznost uporabnika, da za vsakokratno uporabo komercialno izdanega fonograma, proizvajalcu fonograma plača enkratno primerno nadomestilo. Vrhovno sodišče je v obeh revizijskih odločbah izključilo obogatitveno naravo tovrstnega zahtevka. S tem je izrecno spremenilo svoje dosedanje stališče, da je v primeru, ko uporaba avtorskih del med strankama ni bila dogovorjena, temelj tožbenega zahtevka verzijski8 ali odškodninski9. Odstop od svoje dosedanje sodne prakse je utemeljilo zgolj z ugotovitvijo, da je podlaga utemeljena neposredno na podlagi zakona.
+
+19. Prvostopenjsko sodišče je o zahtevku tožeče stranke odločilo na temelju 190. člena OZ. Zoper takšno stališče pritožbeno sodišče nima pomislekov materialnopravne narave.
+
+Glede podlage tarife tožeče stranke T 2005 in SS 2006
+
+20. Za jasno opredelitev narave obeh tarif je potrebno upoštevati zakonsko podlago, na podlagi katere je bila posamezna tarifa sprejeta. Obe tarifi sta bili namreč uveljavljeni na določilih ZASP, pri čemer pa so se ustrezna določila zakona spreminjala in prilagajala razvoju avtorskega prava v RS. Zakonski okvir, na katerem temeljijo posamezne tarife, predstavlja tudi ustrezno podlago za oceno dopustnega obsega avtonomije tistega, ki je posamezno tarifo sprejel.
+
+21. Tožeča stranka ima dovoljenje za kolektivno upravljanje pravic glasbenih izvajalcev in proizvajalcev fonogramov. Imetniki pravic, katere upravlja tožeča stranka, imajo na zakonu utemeljeno poplačilno pravico (prvi odstavek 130. člena in 122. člen ZASP). Tako opredeljen zakonski položaj nosilcev pravic omogoča tožeči stranki, da uveljavlja v njihovo korist od vsakokratnega javnega priobčevanja fonograma primerno nadomestilo, ne more pa uveljavljati prepovednih zahtevkov.10 Ker ZASP od uveljavitve dalje ni vseboval normativne vsebine, ki bi konkretizirala nedoločen pravni pojem primernega nadomestila, je bilo nujno vzpostaviti pravni okvir, na podlagi katerega bi bilo omogočeno na predvidljiv in jasen način ugotoviti višino odmene, ki jo mora plačati uporabnik nosilcem navedenih pravic. V naprej določljivo primerno nadomestilo je bilo v korist imetnikov pravic, kakor tudi uporabnikov.
+
+22. T 2005 je tožeča stranka sprejela v času po uveljavitvi novele ZASP-B (Ur. l. RS, št. 43/2004), ki je v sistem vgradila določanje pogojev in načinov uporabe teh del ter višin nadomestil za njihovo uporabo preko skupnih sporazumov, ki jih kolektivne organizacije sklepajo z reprezentativnimi združenji uporabnikov, ki v skladu z zakonom uporabljajo varovana dela iz repertoarja kolektivnih organizacij (prvi odstavek 156. člena po noveli ZASP-B). Hkrati pa je zakon kolektivnim organizacijam podelil upravičenje za sprejem tarife (prvi odstavek 157. člena po noveli ZASP-B), ki veljajo do sklenitve skupnih sporazumov iz 156. člena (drugi odstavek 156. člena po noveli ZASP-B; vse te določbe so bile kasneje bistveno spremenjene). Zakon je tako omogočil kolektivnim organizacijam, da ob upoštevanju tarife s posameznimi uporabniki sklepajo pogodbe o neizključnem prenosu pravic uporabe teh del (prvi odstavek 158. člena ZASP). Zakon sam je torej omejil časovno veljavnost T 2005 do uveljavitve skupnega sporazuma za posamezno vrsto uporabnikov. Tudi tožeča stranka je v drugem odstavku 1. člena T 2005 v smislu drugega odstavka 157. člena ZASP sama odkazala na veljavnost SS 2006.
+
+23. Z uveljavitvijo novele ZASP-C (Ur. l. RS, št. 17/2006) je zakon posegel v reševanje konfliktnega razmerja v primeru sklepanja skupnih sporazumov z uveljavitvijo arbitraže. Ta zakonska sprememba ni odločilna za presojo veljavnosti tarife, na katero se sklicuje tožeča stranka. V konkretnem primeru namreč ni sporno, da tožena stranka spada k uporabnikom, za katere veljajo določila SS 2006.
+
+24. V način določanja primernega nadomestila je zakonodajalec ponovno posegel z novelo ZASP-D (Ur. l. RS, št. 139/2006) z ureditvijo pooblastil Sveta za avtorsko pravo, da z odločbo določi tarifo, v kolikor je ni mogoče določiti s skupnim sporazumom. Tudi ta sprememba ZASP ni odločilna za presojo v tej konkretni zadevi. Je pa zgodovinski razvoj pravnih norm, ki so urejale način konkretizacije pravil za opredelitev pojma primernega nadomestila za uporabo pravic, za katere skrbi tožeča stranka, potrebno upoštevati kot dodaten argument pri razlagi pravnega položaja obeh pravdnih strank v konkretnem sporu. Po uveljavitvi novele ZASP-D je upravičenje tožeče stranke, da sama določa tarifo za primerno nadomestilo za uporabo varovanih pravic, omejeno zgolj še na prehodno obdobje za primere iz četrtega odstavka 156. člena ZASP. Določitev primernega nadomestila za posamezne kategorije uporabnikov je torej predvsem v domeni skleniteljev skupnega sporazuma ali Sveta za avtorsko pravo. Ker pa gre v konkretnem primeru za toženo stranko, ki spada v kategorijo uporabnikov, za katere veljajo določila SS 2006, je za opredelitev pravnega okvirja presoje konkretnega spora odločilno vprašanje, ali smejo uživati pravno varstvo vse določbe SS 2006, ki se nanašajo na toženo stranko in na katere se sklicuje tožeča stranka. Odločilna je torej presoja meja pogodbene avtonomije strank, ki sklepajo skupni sporazum.
+
+Omejitev pogodbene svobode tožeče stranke
+
+25. Z zakonsko uveljavitvijo določanja primernega nadomestila za uporabo fonogramov preko skupnih sporazumov je bila tožeča stranka postavljena v dvojni pogodbeni položaj, pri čemer imajo pogodbene stranke v obeh teh položajih omejeno pogodbeno avtonomijo. Pogodbeno urejanje primernega nadomestila z reprezentativnimi predstavniki uporabnikov predstavlja zakonsko urejen poseg v monopolni položaj tožeče stranke. Ta monopolni položaj tožeči stranki zagotavlja sam sistem kolektivnega uveljavljanja pravic. Ustavno sodišče je z odločbo U-I-240/10 z dne 16. 5. 2013 v postopku, začetem na pobudo tožeče stranke, odločilo, da niso v neskladju z Ustavo določbe drugega odstavka 156. člena, prvega odstavka 157.a člena, prvega in tretjega odstavka 157.b člena ter 1. točke prvega odstavka 157.e člena ZASP, ki določajo upravičenja Sveta za avtorsko pravo za določanje tarife brez soglasja kolektivne organizacije, oziroma ocene primernosti tarife, določene s skupnim sporazumom. Ustavno sodišče je dopustnost takšnega posega v položaj tožeče stranke utemeljilo na razumnih razlogih za omejitev monopolnega položaja kolektivne organizacije.11 Ustavno dopustna je torej tudi omejitev pogodbene svobode pri določanju primernosti tarife (drugi odstavek 157.a člena ZASP; sedaj 2. odstavek 53. člena ZKUASP).
+
+26. Omejitev pogodbene svobode je utemeljena tudi na učinkih, ki jih ustvarja tarifa, določena s skupnim sporazumom. Skupni sporazum velja za vse istovrstne uporabnike avtorskih del iz repertoarja kolektivne organizacije, ne glede na to ali so sodelovali pri pogajanjih (šesti odstavek 157. člena ZASP in sedaj 7. odstavek 44. člena ZKUASP). Pogodbe, ki jih sklenejo uporabniki s kolektivno organizacijo, morajo biti skladne s skupnim sporazumom. Ker pa je ZASP v drugem odstavku 158. člena omogočil uporabniku zakoniti prenos neizključne pravice predvajanja fonogramov tudi brez sklenitve pogodbe, določbe šestega odstavka 157. člena ZASP ni mogoče razlagati kot kontrahirno dolžnost uporabnikov. Kontrahirna dolžnost je izrecno predpisana le za tožečo stranko, saj je na zahtevo uporabnika del dolžna skleniti pogodbo o neizključnem prenosu pravic za uporabo fonogramov (prvi odstavek 158. člena ZASP). Navedeno ureditev je ZKUASP prevzel brez bistvenih sprememb (7. odstavek 44. člen, 2. in 3. odstavek 47. člena ZKUASP), zato velja prej navedeni sklep tudi za po ZKUASP vzpostavljeno ureditev.
+
+Ponovno odkazovanje na T 2005
+
+27. Za odločitev o tem, po kateri tarifi je tožeča stranka upravičena uveljavljati nadomestilo za uporabo fonogramov od tožene stranke, je torej odločilen odgovor na vprašanje, ali imajo ustrezno zakonsko podlago tiste določbe SS 2006, s katerimi je za posamezne kategorije uporabnikov ponovno odkazana uporaba T 2005. SS 2006 ima s tem v zvezi zgolj eno izrecno določbo v drugem odstavku 4. člena, v katerem je odkazovanje na uporabo T 2005 vezano na položaj uporabnika, ki nima sklenjene individualne pogodbe pod pogoji SS 2006. Za takega uporabnika se šteje, da je ustrezna pravica prenesena, če položi na račun tožeče stranke ali pri sodišču oziroma notarju znesek, ki ga tožeča stranka zaračunava s T 2005, zmanjšano za 30%. V istem odstavku je izključena veljavnost SS 2006 za uporabnike, ki nimajo sklenjene individualne pogodbe in ki večkratno ne plačajo upravičeno zaračunanih nadomestil.
+
+28. Iz obrazložitve obeh revizijskih odločb VSRS izhaja, da je takšno odkazovanje na uporabo T 2005 potrebno razumeti tudi iz prehodne določbe 12. člena SS 2006. Po tej določbi za uporabnike iz prvega odstavka tega člena, ki do izteka prehodne dobe do 15. 1. 2007 kljub opozorilu oziroma obvestilu tožeče stranke ne pristopijo k sklepanju individualne pogodbe, sporazum ne velja. Pritožbeno sodišče pa v tej določbi še vedno ne vidi odkazovanja na uporabo T 2005 za tovrstno skupino uporabnikov.
+
+29. Tudi v primeru upoštevanja take razlage SS 2006, kot jo ponuja tožeča stranka, je potrebno presoditi, ali ima diferenciacija uporabnikov na (ne)sklenitvi individualne pogodbe s tožečo stranko, kot odločilni okoliščini za izračun primernega nadomestila, ustrezen temelj v določilih ZASP.
+
+30. Po razlagi SS 2006, ki jo ponuja tožeča stranka, naj bi navedena okoliščina razvrščala uporabnike na tri kategorije:
+
+1) uporabniki, ki s tožečo stranko sklenejo individualne pogodbe o pogojih in načinu uporabe varovanih del iz repertoarja tožeče stranke - zanje naj bi veljala dogovorjena tarifa s SS 2006;
+
+2) uporabniki, ki individualne pogodbe s tožečo stranko ne sklenejo, položijo pa znesek, določen s Tarifo, zmanjšan za 30%;
+
+3) uporabniki, ki ne sklenejo pogodbe in ne položijo zneska, določenega s T 2005, zmanjšanega za 30% - zanje naj bi veljala višina tarife po T 2005.
+
+31. Primerjava višine tarif po T 2005 glede na SS 2006 pokaže, da je višina tarife pri primerljivih kategorijah od dva pa tudi do devetkrat višja po T 2005 glede na SS 2006.12 Takšno neskladje je logičen odraz monopolnega položaja tožeče stranke pri določanju T 2005. V okviru pogodbenega usklajevanja SS 2006 so bila torej dogovorjena nadomestila na ustrezno nižji ravni, sprejemljivi za vse podpisnike SS 2006. V tej višini določeno nadomestilo zapolnjuje pravni standard primernega nadomestila v smislu določb ZASP.
+
+Opustitev sklenitve pogodbe kot podlaga za razlikovanje uporabnikov
+
+32. Pritožbeno sodišče vztraja pri svojem ustaljenem stališču, da sklenitelji SS 2006 niso imeli zakonske podlage za razlikovanje uporabnikov glede na sklenitev ali nesklenitev pogodbe s tožečo stranko v določbah ZASP, ki so glede tega prisilne. ZASP sicer dopušča odprto polje urejanja vprašanj s skupnim sporazumom z uporabo besedne zveze v začetku četrtega odstavka 157. člena ZASP (sedaj 4. odstavek 44. člena ZKUASP): "Skupni sporazum določa najmanj: ....", kakor tudi z odprtim kriterijem iz 3. točke istega odstavka, ki se glasi: 3. okoliščine uporabe, zaradi katerih se plačilo avtorskega honorarja ali nadomestila po tarifi zviša, zniža ali oprosti. Sklenitev ali opustitev sklenitve pogodbe s tožečo stranko pa nima odločilnega učinka na višino nadomestila, ki ga mora plačati uporabnik.
+
+33. Do dopustnosti razlik v višini nadomestila se je opredeljevalo tudi Sodišče ES. Razlike v višini nadomestila so možne in z vidika konkurenčnega prava neproblematične, če jih je mogoče upravičiti s sklicevanjem na objektivne in relevantne razlike,13 kot je vpliv na znižanje operativnih stroškov kolektivne organizacije, na račun katerih so tarife za posamezne skupine uporabnikov nižje.14 Tudi teorija poudarja, da so popusti (kot razlike v tarifah predstavlja tožeča stranke), katerih namen je zmanjšanje stroškov upravljanja, splošna praksa kolektivnih organizacij in lahko segajo do približno 20 %.15 Že ta primerjava kaže, da diferenciacija tožeče stranke prebija navedene okvirje in temelji izključno na izhodiščnem položaju monopola, ki ga je imela tožeča stranka pri oblikovanju T 2005.
+
+34. Okoliščina (ne)sklenitve individualne pogodbe uporabnika sicer vpliva na njegov položaj v razmerju do tožeče stranke. V primeru sklenitve pogodbe je vzpostavljeno pogodbeno razmerje, ki predstavlja podlago za neizključen prenos pravic uporabe fonogramov na uporabnika, tožeča stranka pa s tem pridobi v razmerju do uporabnika pogodbeni temelj za uveljavljanje izpolnitvenega zahtevka na plačilo nadomestila.
+
+35. Tudi v primeru nesklenitve pogodbe pride do prenosa pravic na uporabnika, v kolikor uporabnik položi na račun tožeče stranke, sodišča ali notarja znesek, ki ga zaračunava po tarifi tožeča stranka (drugi odstavek 158. člena ZASP). Tudi v tem primeru imajo nosilci pravic, ki jih zastopa tožeča stranka, zagotovljeno poplačilno upravičenje s samim aktivnim ravnanjem uporabnika. Po prepričanju pritožbenega sodišča je besedilo zakona "....znesek, ki ga po tarifi zaračunava kolektivna organizacija", potrebno razumeti enoznačno v smislu nadomestila, ki bi ga tožeča stranka zaračunavala po pogodbi na podlagi tarife iz SS 2006. Ker kolektivne organizacije tovrstnim uporabnikom nadomestil ne zaračunavajo, pritožbeno sodišče ne vidi podlage, za dogovor v skupnem sporazumu o uporabi T 2005. Tako določeno nadomestilo namreč kljub priznanemu popustu (30%) glede na razlike med obema tarifama, še vedno bistveno presega višino nadomestila, ki bi jo uporabnik plačeval po pogodbi v skladu s SS 2006. Pritožbeno sodišče pojasnilo glede te kategorije uporabnikov podaja zgolj v odgovor, da naj bi bili ob drugačni razlagi uporabniki iz tretje skupine, ki nezakonito uporabljajo fonograme, v boljšem položaju kot uporabniki iz drugega odstavka 158. člena ZASP.
+
+36. Tožeča stranka šteje kot tretjo skupino uporabnike, ki nimajo z njo sklenjene pogodbe in ne plačujejo nadomestila v smislu drugega odstavka 158. člena ZASP (sedaj 3. odstavek 47. člena ZKUASP). Med tovrstne uporabnike je šteti glede na dejanske ugotovitve prvostopenjskega sodišča tudi toženo stranko.
+
+37. Uporabnik, ki brez zakonske podlage uporablja fonograme, ima položaj kršitelja pravic ali pa neupravičeno obogatene osebe. Zoper uporabnika lahko tožeča stranka kot kolektivni upravljavec naperi zahtevke v skladu s prvim odstavkom 164. člena ZASP ali pa na temelju 1. odstavka 190. člena OZ. Kot je bilo že pojasnjeno, ima tožeča stranka pravico uveljavljati zgolj poplačilno upravičenje, pri čemer je pritožbeno sodišče za te zahtevke dopuščalo tako odškodninsko kot obogatitveno podlago. V vsakem primeru pa je tožeča stranka glede višine zahtevka, ki ga lahko uveljavlja, omejena s kogentno določbo 168. člena ZASP. Od nezakonitega uporabnika fonogramov lahko uveljavlja le odškodnino po splošnih pravilih o povrnitvi škode ali v višini nadomestila za zakonito uporabo te vrste. Hkrati pa lahko tožeča stranka ob predpostavkah iz tretjega odstavka 168. člena ZASP uveljavlja tudi civilno kazen do višine 200 % nadomestila za zakonito uporabo. Najvišji skupni znesek, ki ga lahko uveljavi nosilec pravice od kršitelja, tako ne more preseči trikratnega zneska nadomestila za zakonito uporabo.
+
+38. Tudi v tem primeru je po prepričanju pritožbenega sodišča potrebno pojem nadomestila za zakonito uporabo fonograma razumeti enoznačno, to je v višini, ki bi ga bila tožeča stranka upravičena zaračunavati kršitelju (toženi stranki) v primeru, da bi imela sklenjeno pogodbo o prenosu te pravice na toženo stranko.
+
+39. Ni zakonskega temelja, da bi lahko tožeča stranka v okviru sklepanja skupnega sporazuma urejala obseg upravičenj, ki jih lahko uveljavlja zoper kršitelja pravice, to je toženo stranko. Ravno tak učinek poskuša tožeča stranka doseči z interpretacijo, da SS 2006 ne učinkuje na toženo stranko in da zanjo še vedno veljajo določila T 2005. Ob upoštevanju že pojasnjenih razlik med T 2005 in SS 2006, bi to pomenilo, da bi tožeča stranka lahko postavila zahtevek, ki bi bil od dvakrat do devetkrat višji, kot bi ga lahko uveljavljala do uporabnika, če bi z njim imela sklenjeno pogodbo. Položaj uporabnika fonograma bi bil ob takšni razlagi SS 2006 in uporabi T 2005 nesorazmerno drugačen, kot bi bil, če bi bil sklenil pogodbo s tožečo stranko. Če je tako določena višina nadomestila vezana na dejanski stan kršitve pravice, ima lahko izključno kaznovalni učinek. Določanje kaznovalnega učinka nadomestila, ki v bistvenem obsegu presega višino civilne kazni po tretjem odstavku 168. člena ZASP, pa ni skladno s predmetom urejanja skupnega sporazuma v smislu četrtega odstavka 157. člena ZASP in 4. odstavka 44. člena ZASP.
+
+40. Pritožbeno sodišče je s tem podalo razloge, zaradi katerih je odločitev prvostopenjskega sodišča pravilna, kolikor se nanaša na uporabo tarife iz SS 2006. 168. člen ZASP, ki ga je kot argument uporabila prvostopenjska sodba (prvostopenjska sodba, r. št. 8), njegovo uporabo pa grajala pritožba, je bil zgolj del argumentacijske verige in del širše celote.
+
+41. Mnenje prof. dr. M. H. o stroških poslovanja tožeče stranke ne more vplivati na odločitev v tej zadevi. Za odločitev o višini zahtevkov so odločilni pravni razlogi, in ne tisti, ki so podjetniške narave. Prav tako nepomembno je, kakšen je bil domnevni nagib zgolj tožeče stranke pri sklepanju SS 2006. Nagib ene same stranke namreč na veljavnost in razlago sklenjenega sporazuma pač ne more vplivati.
+
+Glede pravne narave skupnega sporazuma16
+
+42. Ustavno sodišče RS je doslej odločalo le o tarifi ene od kolektivnih organizacij (SAZAS), ki je sestavni del Pravilnika o javnem izvajanju in predstavljanju glasbenih del javnosti (Ur. list RS, št, 65/93) in Pravilnika o javni priobčitvi glasbenih del (Ur. list RS, št. 29/98).17. Izrecno je odločilo, da ima kolektivna organizacija lahko javnopravna upravičenja in da je pravilnik, vključno s tarifo, splošni akt za izvrševanje javnopravnih upravičenj (navedena odločba, r. št. 27, 29 in 33). Takšna je torej po presoji Ustavnega sodišča RS pravna narava T 2005 in njenega sestavnega dela, to je tarife. O pravni naravi skupnega sporazuma pa še ni bila izdana nobena odločba Ustavnega sodišča.
+
+43. Skupni sporazum po presoji VSL ni pogodba obveznostnega prava. Prvi razlog je, da 157. člen ZASP (in sedaj 44. člena ZKUASP), ki ureja skupne sporazume, pojma "pogodba" niti ne uporablja. Drugi razlog je, da skupni sporazum predvsem opredeljuje pravice in obveznosti tretjih oseb, ki pri sklenitvi sploh ne sodelujejo (gl. 4. odstavek 157. člena ZASP in sedaj 4. odstavek 44. člena ZKUASP). Te tretje osebe so uporabniki fonogramov. Res je sicer, da koristi uporabnikov fonogramov v postopku sklenitve skupnega sporazuma zagovarjajo reprezentativna združenja, vendar ti niso pooblaščenci (74. člen OZ) uporabnikov fonogramov, temveč zgolj interesno združenje. Tretji razlog je, da bi bil skupni sporazum lahko kvečjemu podoben pogodbi v škodo tretjega, ker določa obveznosti uporabnikov fonogramov. Takšne pogodbe pa OZ ne pozna.
+
+44. Skupni sporazum torej ni pogodba, njegov učinek pa je enak kot pri podzakonskem splošnem aktu, sprejetem za izvrševanje javnopravnih upravičenj (121. člen Ustave). Podoben je tudi kolektivni pogodbi delovnega prava. Razlogov za to, da gre za vrsto podzakonskega akta, je več. Prvi razlog je povezan s samo pravno naravo (enostransko) sprejete tarife. Ker ima le-ta glede na prej navedeno odločbo US RS pravno naravo splošnega akta, je to pač tehten razlog, da ima takšno naravo tudi tisti akt, ki tako tarifo nadomesti. Težko si je namreč predstavljati, kako bi lahko skupni sporazum, če bi se ga razumelo kot zasebnopravni akt, nadomestil javnopravni (podzakonski) predpis (tarifo). Drugi in naslednji razlogi pa so povezani s samim položajem skupnega sporazuma, kot ga opredeljuje 157. člen ZASP. Že vabilo na pogajanja za sprejem skupnega sporazuma se mora objaviti v Uradnem listu in potem še sklenjeni sporazum (3. in 5. odstavek 157. člena ZASP). Predvsem pa je pomembno, da skupni sporazum velja za vse istovrstne uporabnike avtorskih del. Velja celo, če niso sodelovali pri pogajanjih ali sklenitvi (6. odstavek 157. člena ZASP). To velja tudi za tarifo kot nujni sestavni del takšnega sporazuma (1. točka 4. odstavka 157. člena ZASP). Uporabniki avtorskih del so dolžni s kolektivno organizacijo skleniti pogodbo v skladu s tem skupnim sporazumom (6. odstavek 157. člena ZASP). Da so potem tudi sodišča vezana na skupni sporazum, je logična posledica (7. odstavek 157. člena ZASP). Vezana pa so lahko le toliko, kolikor so vezana na druge podzakonske predpise. 44. člen ZKUASP te ureditve ni v ničemer bistveno spremenil.
+
+45. Sodišče je vezano le na ustavo in zakone (125. člen Ustave), pri ostalih podzakonskih predpisih lahko uporabi exceptio illegalis. To pomeni, da sodišče samo preizkusi, ali je podzakonski predpis v skladu z zakonom. Doslej ni bilo dvoma, da ima takšno pravico pri vsakem, po javnopravnem telesu izdanem podzakonskem aktu. Nobenega razloga pa že glede na besedilo 125. člena Ustave ni, da bi imelo sodišče manjšo pravico preizkusiti akt, ki ima vse učinke podzakonskega akta zgolj zato, ker ga ni sprejelo kakšno javnopravno telo. Ker ima tako pravico pri T 2005, jo ima gotovo tudi pri SS. Če je kakšna določba o predpostavkah za uporabo SS 2006 v nasprotju z ZASP, je sodišče ne uporabi. Pritožbeno sodišče je zato v tej zadevi 125. člen Ustave uporabilo za preizkus pravne pravilnosti posameznih določb SS 2006.
+
+46. Pritožbeno sodišče zato vztraja pri že izraženemu stališču v predhodnih odločbah, da določbam SS 2006, ki višino nadomestila diferencira na kriteriju (ne)sklenjenosti pogodb s tožečo stranko, s katerimi bi se toženi stranki na tako nerazumen način povečale obveznosti do tožeče stranke, ni mogoče nuditi pravnega varstva. Sklenitelji SS 2006 so s temi določbami presegli dopusten okvir urejanja, ki jim ga daje 157. člen ZASP. Določila SS 2006 so v tem delu v izrecnem nasprotju s kogentnimi določbami 168. člena ZASP. Zato jih sodišče pri presoji utemeljenosti zahtevkov tožeče stranke ne more upoštevati (exceptio illegalis). Pritožbeno sodišče zato šteje kot materialnopravno pravilno stališče prvostopenjskega sodišča, da predstavljajo določila SS 2006 pravno osnovo za izračun upravičenj tožeče stranke do tožene stranke, ki je s svojim ravnanjem nezakonito posegala v pravice izvajalcev in proizvajalcev fonogramov. Podporo k takšnemu stališču je najti tudi v strokovni literaturi.18
+
+47. Pravno mnenje prof. dr. G. T. je za sodišče seveda nezavezujoče, saj mora materialno pravo pravilno uporabiti po uradni dolžnosti. O njem se je prvostopenjsko sodišče izjavilo posredno tako, da T 2005 ni uporabilo. Zakaj je tako ravnalo, pa je pojasnilo.
+
+Trditve tožeče stranke o obratovanju tožene stranke
+
+48. Pravilno pa je odločilo prvostopenjsko sodišče tudi, ko je odločalo o okoliščinah, ki vplivajo na višino nadomestila.
+
+49. Tožeča stranka je v svoji tožbi navajala zgolj merila (kriterije), ki so ustrezala tistim iz T 2005. Trditve tožeče stranke je prvostopenjska sodba povzela v r. št. 1. To velja za čas predvajanja, glede katerega je tožeča stranka navedla kot merilo glede na T 2005, ne pa tudi, do kdaj se glasba predvaja v resnici. Prvostopenjsko sodišče je zato ravnalo prav, ker se je pri svoji odločitvi oprlo na SS 2006 tako, da je kot temelj za svojo odločitev vzelo nižjo od dveh mogočih postavk, kajti gotovo je bilo le, da se fonogrami predvajajo.
+
+Plačilo DDV
+
+50. Pravilno prvostopenjsko sodišče tožeči stranki ni prisodilo tudi za DDV zvišan znesek neupravičene obogatitve. Pri neupravičeni obogatitvi ni odločilna le dolžnikova obogatitev, temveč tudi upnikova škoda (1. odstavek 190. člena OZ). Ta škoda pa je razlika v premoženju, do katere je prišlo zaradi neupravičene obogatitve. Od zneska neupravičene obogatitve tožeči stranki ni treba plačati DDV, saj ni sam prostovoljno opravila nobene storitve (1. odstavek 3. člena ZDDV-1), zato za znesek DDV njeno premoženje ni bilo zmanjšano.
+
+II. CIVILNA KAZEN
+
+51. Pravni temelj za določitev višine nadomestila, odškodnine zaradi nedovoljenega predvajanja fonogramov in civilne kazni je enak. To je tarifa iz SS 2006. Da je prvostopenjsko sodišče ravnalo prav, ker jo je uporabilo, je pritožbeno sodišče že obrazložilo. Na tem mestu zato obrazložitve ni potrebno ponavljati.
+
+52. Glede višine civilne kazni je prvostopenjsko sodišče odločilo povsem v skladu z dosedanjo sodno prakso Okrožnega sodišča v Ljubljani in tudi Višjega sodišča v Ljubljani. Če tožeča stranka prvič sodno zahteva plačilo za predvajanje fonogramov, se ji je doslej praviloma prisodila civilna kazen v višini 100 % nadomestila. Na višino civilne kazni niso vplivala niti opozorila tožeče stranke niti sama dolžina predvajanja fonogramov. Le v primeru prav posebnih okoliščin, drugih kot naštetih, je bila civilna kazen višja ali nižja. Teh posebnih okoliščin pa v tej zadevi tudi po presoji pritožbenega sodišča ni bilo.
+
+III. PRAVDNI STROŠKI
+
+53. Neutemeljena je tudi pritožba zoper odločitev o stroških postopka. Tožeča stranka bi lahko zahtevala le povrnitev stroškov, ki so nastali zaradi postopka (1. odstavek 151. člena ZPP). Tožeča stranka v teku prvostopenjskega postopka ni zahtevala povrnitev stroškov opomina, temveč je zahtevala povrnitev stroškov za "Poziv pooblaščenca na ureditev razmerja". Nikakršnega pojasnila ni bilo, kakšna naj bi bila povezava takšnega poziva s pravdo samo. Prvostopenjsko sodišče je ravnalo prav, ker takšni zahtevi ni ugodilo.
+
+54. Pritožbeno sodišče je moralo odločiti še o stroških pritožbe (1. odstavek 165. člena ZPP). Ker pritožba ni bila uspešna, pritožnica ni upravičena do povrnitve pritožbenih stroškov (1. odstavek 154. člena ZPP).
+
+-------------------------------
+
+1 Ur. l. RS, št. 107/2006.
+
+2 Ur. l. RS, št. 68/2005.
+
+3 Na primer: opr. št. I Cpg 126/2013 in I Cpg 149/2013, oboje z dne 14. 2. 2013, I Cpg 396/2013 z dne 28. 3. 2013, I Cpg 1430/2012 in I Cpg 726/2013, oboje z dne 29. 8. 2013, I Cpg 1115/2013 in I Cpg 1037/2013, oboje z dne 12. 9. 2013, I Cpg 1223/2013 z dne 27. 12. 2013, I Cpg 720/2013 in I Cpg 990/2013, oboje z dne 23. 1. 2014, I Cpg 1588/2013 z dne 13.2.2014, I Cpg 95/2014 z dne 29. 5. 2014, I Cpg 1265/2013, I Cpg 227/2014, I Cpg 91/2014, V Cpg 650/2014, vse z dne 10. 7. 2014 in I Cpg 231/2014 z dne 17. 7. 2014.
+
+4 Odločba Ustavnega sodišča Up 1211/96 z dne 23. 3. 2000.
+
+5 A. Galič: (2003) "Argument precedensa ali stališče Ustavnega sodišča RS o prepovedi samovoljnega odstopa od sodne prakse" v Revus: revija za evropsko ustavnost, let. 1, št. 1, str. 44-56, 2. točka uvoda in M. Pavčnik (1998): "Argumentacija v pravu", Ljubljana: CZ, str. 160.
+
+6 A. Galič, citirano delo, tč. 34.
+
+7 Sklep US Up 377/00 z dne 26. 2. 2002, enako sklep Up 19/01 z dne 26. 3. 2002.
+
+8 Sodbe VS RS II Ips 124/2011, II Ips 8/2000, II Ips 742/2005, II Ips 124/2011, II Ips 1176/2008 in sklep II Ips 876/2008.
+
+9 "Če med pravdnima strankama ni bila dogovorjena (dovoljena) uporaba avtorskih del, je toženka kršila avtorske pravice, katerih varstvo zagovarja tožnik, in je temelj tožbenega zahtevka, upoštevaje tožnikovo trditveno podlago, mogoče najti v določbi 198. člena OZ o neupravičeni obogatitvi (o uporabi tuje stvari v svojo korist). 168. in 170. člen ZASP predvidevata tudi možnost odškodninskih zahtevkov in zahtevkov za plačilo civilne kazni, vendar tožnik ni zatrjeval ustreznih predpostavk" (Sklep VS RS II Ips 876/2008 z dne 19. 1. 2012, podobno tudi Sodba VS RS II Ips 1176/2008).
+
+10 Glej 14. točko obrazložitve odločbe US U-I-240/10 z opombo št. 10.
+
+11 16. točka obrazložitve odločbe U-I-240/10.
+
+12 Na primer: uporabnik, ki fonograme predvaja v gostinskem obratu z uporabo radia po 23.00 uri na 51 m2 bo po T 2005 plačal 35,26 EUR mesečnega nadomestila, kar je 3,38-kratnik tarife po SS 2006 (10,43 EUR), za pri­ob­če­vanje fonogramov na 501 m2 pa bo njegovo mesečno nadomestilo znašalo 170,18 EUR, kar je 9,06-kratnik tarife iz SS 2006 (18,78 EUR).
+
+13 Sodišče ES je presojalo učinek tarif kolektivne organizacije, ki so znatno višje kot tarife kolektivnih organizacij drugih držav članic in ugotovilo, da imajo značaj zlorabe prevladujočega položaja, če razlike v višini tarif niso upravičene z objektivnimi razlikami, ki se nanašajo na situacije v državah članicah (C 395-87 z dne 13. 7. 1989).
+
+14 Predlog Zakona o spremembah in dopolnitvah Zakona o avtorski in sorodnih pravicah, v Poročevalec DZ, št. 20/04, str. 31.
+
+15 Trampuž M. (2007): "Kolektivno uveljavljanje avtorske in sorodnih pravic. Ureditev v Sloveniji in evropski skupnosti", Ljubljana: GV Založba, str. 114.
+
+16 Pritožbeno sodišče s temi argumenti deloma odstopa od zavzetih stališč v utemeljitvi razlogov v 41. točki obrazložitve precedenčne sodbe V Cpg 2029/2014 z dne 3.6.2015, v kateri je prvič argumentirano odstopilo od zavzetih materialnopravnih stališč v obeh revizijskih odločbah glede uporabe T2005 oziroma SS 2006. Pritožbeno sodišče je namreč na nedopustnost uporabe spornih določb SS 2006, ki izključujejo njihovo veljavnost za kršitelje pravic, v navedeni odločbi V Cpg 2029/2014 sklepalo ob presoji veljavnosti (ničnosti) teh določb SS 2006 po pogodbenem pravu. Vendar spremenjena argumentacija ne vpliva na odločilno presojo, da tem določbam SS 2006 ni mogoče nuditi pravnega varstva.
+
+17 Odločba US RS, št. U-I-149/98
+
+18 Dr. Špelca Mežnar: Višina nadomestila za uporabo del iz repertoarja Zavoda IPF v sodni praksi, Pravna praksa 22/2015, stran 9 - 11
