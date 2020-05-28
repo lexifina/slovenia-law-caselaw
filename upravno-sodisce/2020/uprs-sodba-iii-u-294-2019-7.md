@@ -1,0 +1,61 @@
+---
+court: "Upravno sodišče Republike Slovenije"
+date: 2020-05-28
+number: "UPRS Sodba III U 294/2019-7"
+url: "https://www.sodnapraksa.si/dokument/uprs/6344299"
+source: "sodnapraksa.si, zbirka sodne prakse Vrhovnega sodišča RS, baza UPRS"
+ecli: "ECLI:SI:UPRS:2020:III.U.294.2019.7"
+department: "Upravni oddelek"
+panel: "Lea Chiabai (preds.), Andrej Orel (poroč.), Valentina Rustja"
+registry: "UP00035876"
+published: "2020-09-22"
+areas: ["BREZPLAČNA PRAVNA POMOČ"]
+keywords: ["dodelitev brezplačne pravne pomoči", "pogoji za dodelitev brezplačne pravne pomoči", "veriženje prošenj za dodelitev brezplačne pravne pomoči"]
+legislation: ["ZBPP člen 8, 20, 32, 36, 36/1"]
+---
+
+# Upravno sodišče Republike Slovenije, UPRS Sodba III U 294/2019-7
+
+## Jedro
+
+Brezplačna pravna pomoč se ne dodeli v upravnih sporih zaradi dodelitve brezplačne pravne pomoč. Po presoji sodišča to velja tako za vložitev tožbe in nadaljnje pravno svetovanje ter zastopanje v postopku pred sodiščem prve stopnje kot tudi za vložitev pravnih sredstev v takšnem upravnem sporu. Sodišče je že v obstoječi sodni praksi pri presoji ustavne skladnosti opisane zakonske ureditve izhajalo iz podmene, da se s takšno ureditvijo preprečuje veriženje prošenj za dodelitev BPP.
+
+## Izrek
+
+Tožba se zavrne.
+
+## Obrazložitev
+
+1. Služba za brezplačno pravno pomoč Upravnega sodišča Republike Slovenije (v nadaljevanju tožena stranka) je z izpodbijanim sklepom zavrgla prošnjo tožeče stranke z dne 3. 9. 2019, dopolnjeno dne 1. 10. 2019, za dodelitev brezplačne pravne pomoči.
+
+2. V obrazložitvi svoje odločitve je tožena stranka ugotovila, da je tožeča stranka dne 3. 9. 2019 pri Upravnem sodišču RS, oddelek v Novi Gorici, vložila vlogo, ki jo je naslovila kot "zahteva za vrnitev v prejšnje stanje, revizijo, obnovo postopka in druga pravna sredstva zaradi sodbe III U 138/2019-7 z dne 11. 7. 2019, zaradi sodbe III U 159/2019-6 z dne 4. 7. 2019 in zaradi sodbe III U 171/2019-6 z dne 17. 7. 2019 in sicer zaradi skrajno neumestnih in nesmiselnih odločitev v krožnem postopanju".
+
+3. Zakon o brezplačni pravni pomoči (v nadaljevanju ZBPP) v drugem odstavku 34. člena določa, da pristojni organ za brezplačno pravno pomoč postopa po zakonu, ki ureja splošni upravni postopek, v kolikor ZBPP ne določa drugače. Organ odloča o dodelitvi brezplačne pravne pomoči (v nadaljevanju BPP) na podlagi ustrezne vloge prosilca ter je pri odločanju, obliki in obsegu te pomoči vezan na zahtevek, ki ga postavi prosilec, BPP pa se praviloma dodeli za vsako zadevo posebej.
+
+4. Tožena stranka v nadaljevanju pojasnjuje, da je treba v skladu z 32. členom ZBPP prošnjo za dodelitve BPP vložiti na za to predvidenem obrazcu, oziroma mora prošnja vsebovati vse elemente določene v tem členu in sicer osebno ime, davčno številko, EMŠO in naslov stalnega ali začasnega prebivališča prosilca, enake podatke njegovih družinskih članov, podatke o zadevi ter navedbo oblike in obsega BPP. Če je vloga prosilca nerazumljiva ali nepopolna, organ za BPP na podlagi prvega odstavka 67. člena Zakona o splošnem upravnem postopku (v nadaljevanju ZUP) od prosilca zahteva, da pomanjkljivosti odpravi v določenem roku, če prosilec tega ne stori, organ s sklepom njegovo vlogo zavrže.
+
+5. Organ za BPP je ugotovil, da prošnja tožeče stranke za dodelitev BPP ni vsebovala prej navedenih podatkov, zato ga je z dopisom z dne 6. 9. 2019 pozval, da v roku 5 dni od prejema poziva dopolni vlogo tako, da izpolni prošnjo za BPP na priloženem obrazcu ali dopolni vlogo z manjkajočimi podatki iz drugega odstavka 32. člena ZBPP in ZBBP-C tako, da bo vloga vsebovala vsebino posameznih rubrik (vsebina rubrik v prošnji in zaporedje rubrik mora biti enaka vsebini obrazca), vključno s podajo oziroma podpisom izjav, ki se nahajajo na strani 4 obrazca BPP št. 1, da jasno navede ali prošnjo za dodelitev BPP vlaga zaradi izrednih pravnih sredstev, to je jasno navede za katero izredno pravno sredstvo vlaga prošnjo za dodelitev BPP in predvsem jasno navede v zvezi s katero (III U) zadevo zaproša BPP ter da skladno s tem v prošnji navede tudi obvezne sestavine take prošnje. Tožeči stranki so bila poleg obrazca BPP št. 1, poslana tudi navodila Ministrstva za pravosodje za izpolnitev tega obrazca, ob tem pa je bila tudi opozorjena na pravne posledice, če v določenem roku pomanjkljivosti ne bo odpravila, kot je od nje zahtevano torej, da bo pristojni organ za BPP s sklepom tako vlogo zavrgel.
+
+6. Tožeča stranka, kot ugotavlja tožena stranka, svoje vloge ni ustrezno dopolnila. Navedbe tožeče stranke v dopolnitvi vloge z dne 1. 10. 2019 se ne nanašajo na obravnavano zadevo, ampak prosilec v njej splošno navaja siceršnje že znane težave, ki jih ima in se pri tem pavšalno sklicuje na različne opr. št. III U in različne opr. št. BPP zadeve. Vloga tako ni bila ustrezno dopolnjena v skladu s pozivom z dne 6. 9. 2019, dopolnitvi vloge pa tožeča stranka tudi ni priložila izpolnjenega obrazca BPP št. 1. Vloga je tako ostala nepopolna in neprimerna za obravnavanje, zato jo je tožena stranka zavrgla na podlagi drugega odstavka 67. člena ZUP v zvezi z drugim odstavkom 34. člena ZBPP.
+
+7. Tožeča stranka se z odločitvijo tožene stranke ne strinja in sodišču smiselno predlaga, da izpodbijano odločbo odpravi ter ji dodeli brezplačno pravno pomoč. V vlogi z dne 19. 7. 2019, ki je sicer ne prilaga - opomba sodišča) je navedla, da se pri višjih organih izdajajo zelo kratke odločitve brez obrazložitev, v katerih pa so vsebovane laži, ki jih je pri odločanju upoštevalo prvostopenjsko sodišče. Sodišča si medsebojno podajajo vloge in pritožbe zavračajo brez obrazložitve. Odločitve raznih sodišč so bile usmerjene k končni odločitvi predsednice Upravnega sodišča, ki njene vloge zavrne ali zavrže. Brezplačna pravna pomoč ji ni odobrena kljub temu, da v pritožbenih postopkih potrebuje odvetniškega zagovornika, za plačilo katerega pa nima zadostnih sredstev. Zavrača ugotovitve, da so njene vloge pavšalne in posplošene, tako da se jih ne da preizkusiti. Ne glede na to, kako sodišče poizkuša tolmačiti vlogo za vrnitev v prejšnje stanje ter vložitev izrednih pravnih sredstev se le-te nanašajo na predhodne odločitve o plačilu stroškov, ki se nanašajo na njeno stanovanje. V zadevi ji je nujno potrebna odvetniška BPP zaradi obravnave pri Delovnem in socialnem sodišču, saj gre za socialno zadevo glede na 35. člen Ustave v zvezi s poseganjem v njena družinska razmerja. Vztraja pri izločitvi sodnika A.A. v zadevi I P 158/2015 (v tožbi sicer ni navedla letnice, iz upravnega spisa pa izhaja, da gre za zadevo Okrožnega sodišča v ..., I P 158/2015).
+
+8. Tožena stranka je sodišču predložila spise zadeve, na tožbo pa ni odgovorila.
+
+K točki I izreka:
+
+9. Tožba ni utemeljena.
+
+10. V obravnavanem primeru se je vloga tožeče stranke za dodelitev BPP nanašala na zadeve, to je upravni spor, ki se je vodil pred tem sodiščem pod opr. št. III U 138/2019, III U 159/2019 in III U 171/2019. Za odločanje o vlogi-prošnji za dodelitev BPP je tako glede na določbo 3. alineje prvega odstavka 31. a člena ZBPP pristojna tožena stranka, torej organ za BPP Upravnega sodišča RS. O tožbi v upravnem sporu zoper izpodbijani sklep pa glede na določbe četrtega odstavka 34. člena ZBPP in določbe Zakona o upravnem sporu (v nadaljevanju ZUS-1) odloča to sodišče. Takšno zakonsko ureditev je že presojalo Ustavno sodišče in ugotovilo, da ni v neskladju z Ustavo (odločba št. U-I-125/10 z dne 31. 5. 2012). Podlage, da bi v zadevi odločalo Delovno in socialno sodišče torej ni.
+
+11. Kot je bilo tožeči stranki že večkrat pojasnjeno, zgolj to, da se stranka ne strinja z določeno sodno odločitvijo, za dodelitve BPP ne zadošča, ampak morajo biti za to izpolnjeni vsi z zakonom predpisani pogoji, najprej formalni. O dodelitvi BPP se odloča na podlagi vloge prosilca, ki mora biti razumljiva in mora obsegati vse, kar je treba, da se lahko obravnava (125. člen in prvi odstavek 66. člen ZUP, katerega določbe se po drugem odstavku 34. člena ZBPP uporabljajo za vprašanje postopka, ki ZBPP niso urejena). Vlogo, s katero se uveljavlja dodelitev BPP, ZBPP imenuje prošnja za dodelitev BPP. Glede le-te prvi odstavek 32. člena ZBPP določa, da prosilec prošnjo za dodelitev BPP vloži pisno na obrazcu, ki ga predpiše minister, pristojen za pravosodje. Če prošnja ni vložena na predpisanem obrazcu, mora vsebovati vse podatke iz drugega odstavka 32. člena ZBPP tako, kot je v obrazložitvi izpodbijane odločbe že povzela tožena stranka. Šele takšna prošnja je formalno popolna in pomeni podlago za vsebinsko ugotavljanje ali so izpolnjeni z zakonom določeni pogoji za dodelitev BPP (v tej zvezi glej tudi 20. člen ZBPP).
+
+12. V obravnavanem primeru prošnja za dodelitev BPP ni bila podana na predpisanem obrazcu in ni imela vseh v drugem odstavku 32. člena ZBPP določenih sestavin. Tožena stranka je tožečo stranko zaradi tega pozvala, naj prošnjo dopolni na priloženem predpisanem obrazcu BPP št. 1 ali pa vlogo dopolni z vsemi predpisanimi podatki in tudi pojasni, za vložitev kakšne vloge oziroma opravo kakšnega pravnega dejanja zahteva dodelitev BPP. Zakon namreč poprave sodbe zaradi nestrinjanja z njo ne predvideva. Tožeča stranka tega ni storila, zato ni bilo podlage, da bi tožena stranka prošnjo lahko vsebinsko obravnavala (v smislu prvega odstavka 36. člena ZBPP, ampak jo je na podlagi drugega odstavka 67. člena ZUP lahko zavrgla). Glede na to, da mora vsaka vloga v vsakem posameznem postopku izpolnjevati vse na podlagi zakona predpisane zahteve za vsebinsko obravnavanje, se tožeča stranka splošno na druge postopke oziroma v njih podane vloge ne more z uspehom sklicevati, tudi njene tožbene navedbe oziroma ugovori, vključno s tistimi o kršenju ustavne pravice do družinskega življenja so splošni in ne dajejo podlage za drugačno odločanje.
+
+13. V obravnavanem primeru gre za presojanje pravilnosti in zakonitosti odločitve o prošnji za dodelitev BPP, za upravni spor zaradi dodelitve BPP v zadevah III U 138/2019, III U 159/2019 in III U 171/2019. Sodišče glede na navedeno dodaja, da bi tožena stranka v tem primeru prošnjo lahko zavrgla že na podlagi 5. alineje 8. člena ZBPP.
+
+14. ZBPP v 5. alineji 8. člena določa, da se BPP po tem zakonu ne dodeli v upravnih sporih zaradi dodelitve BPP. To po presoji sodišča velja tako za vložitev tožbe ter nadaljnje pravno svetovanje in zastopanje v postopku pred sodiščem prve stopnje v upravnem sporu zaradi dodelitve BPP (o čemer se je to sodišče že večkrat izreklo npr. v sodbah v zadevah I U 1026/2016 in I U 1033/2016), kot tudi za vložitev pravnih sredstev v takšnem upravnem sporu. Na takšno razlago kaže že besedilo navedene določbe ZBPP, ki izključitve, dodelitve BPP ne omejuje le na postopek upravnega spora pred sodiščem prve stopnje temveč na upravni spor zaradi dodelitve BPP kot celoto, ki pojmovno zajema tudi pravna sredstva. Če bi zakonodajalec iz opisane ureditve želel izključiti pravna sredstva v upravnem sporu zaradi dodelitve BPP, bi to izrecno zapisal, tega pa ni storil. Na drugačno presojo sodišča ne vpliva niti to, da je (drugače kot za tožbo v drugem odstavku 22. člena ZUS-1) za pravna sredstva v upravnem sporu predpisano zastopanje stranke po pooblaščencu, ki ima opravljen pravniški državni izpit, in zato tožeča stranka sama, ker nima opravljenega pravniškega državnega izpita, teh pravnih sredstev ne more vložiti. Sodišče je v že obstoječi sodni praksi pri presoji ustavne skladnosti opisane zakonske ureditve izhajalo iz podmene, da se s takšno ureditvijo preprečuje veriženje prošenj za dodelitev BPP (da gre v primeru tožeče stranke za takšno veriženje, kaže tudi navedba tožeče stranke, da se njene zahteve za BPP nanašajo na eno in isto zadevo). Glede na navedeno ureditev ni v nasprotju s pravico do enakega varstva pravic iz 22. člena, pravico do dostopa do sodišča iz 23. člena ter pravico do pritožbe iz 25. člena Ustave RS.
+
+15. Ker je izpodbijani sklep pravilen in zakonit je sodišče tožbo kot neutemeljeno zavrnilo na podlagi 63. člena ZUS-1.
+
+16. Sodišče je v upravnem sporu odločilo brez glavne obravnave, ker gre za presojo procesne odločitve, tožeča stranka pa v tožbi ni navedla nobenih za odločitev o tej tožbi pomembnih novih dejstev ali novih dokazov (2. alineja drugega odstavka 59. člena ZUS-1).
