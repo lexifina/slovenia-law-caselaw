@@ -1,0 +1,53 @@
+---
+court: "Višje delovno in socialno sodišče"
+date: 2023-06-08
+number: "VDSS Sodba Pdp 236/2023"
+url: "https://www.sodnapraksa.si/dokument/vdss/6775266"
+source: "sodnapraksa.si, zbirka sodne prakse Vrhovnega sodišča RS, baza VDSS"
+ecli: "ECLI:SI:VDSS:2023:PDP.236.2023"
+department: "Oddelek za individualne in kolektivne delovne spore"
+panel: "Jelka Zorman Bogunovič (preds.), mag. Tanja Pustovrh Pirnat (poroč.), mag. Klavdija Ana Magič"
+registry: "VDS00068339"
+published: "2023-08-17"
+areas: ["DELOVNO PRAVO", "JAVNI ZAVODI"]
+keywords: ["povračilo stroškov prevoza na delo in z dela"]
+legislation: ["ZPP člen 300, 300/1"]
+---
+
+# Višje delovno in socialno sodišče, VDSS Sodba Pdp 236/2023
+
+## Jedro
+
+Glede na to, da toženka v postopku pred sodiščem prve stopnje ni prerekala ureditve, da so delavci upravičeni do povračila stroškov prevoza na delo in z dela na podlagi njenega Pravilnika, na katerega napotuje podjetniška kolektivna pogodba, ter ob nespornem dejstvu, da se tožnik na delo in z dela vozi iz kraja oziroma na razdalji, ki sodi v primestni oziroma medkrajevni promet, pritožbeno sodišče soglaša s pravilnim zaključkom sodišča prve stopnje, da je na podlagi določb Pravilnika upravičen do povračila stroškov prevoza na delo in z dela v višini dnevnih vozovnic, in sicer za število dni prisotnosti na delu, kot izhaja iz priloženih plačilnih list.
+
+Določbe toženkinega Pravilnika je treba upoštevati kot določbe o merilu za povrnitev stroškov prevoza na delo in z dela, torej gre za tehnični predpis, kako se izračunava povračilo stroškov prevoza na delo in z dela, in ne za povračilo dejanskih stroškov z javnim prevozom, zato jih ni mogoče razumeti tako, da bi moral tožnik dejansko uporabljati javni prevoz in v zvezi s tem predložiti dokazila.
+
+## Izrek
+
+I. Pritožba se zavrne in se potrdi izpodbijani del sodbe sodišča prve stopnje.
+
+II. Tožena stranka sama krije svoje stroške pritožbe.
+
+## Obrazložitev
+
+1. Sodišče prve stopnje je toženki naložilo, da tožniku plača razliko v stroških prevoza na delo in z dela za september 2020 v višini 34,20 EUR, za oktober 2020 v višini 47,20 EUR, za november 2020 v višini 32,23 EUR, za december 2020 v višini 35,87 EUR, za januar 2021 v višini 23,80 EUR, za februar 2021 v višini 42,00 EUR, za marec 2021 v višini 34,20 EUR, za april 2021 v višini 47,20 EUR in za maj 2021 v višini 44,60 EUR, vse z zakonskimi zamudnimi obrestmi od 16. dne v mesecu za terjatev preteklega meseca do plačila (I. točka izreka). Višji zahtevek je zavrnilo (II. točka izreka). Toženki je naložilo, da mu povrne stroške postopka v višini 120,97 EUR z zakonskimi zamudnimi obrestmi od poteka 15‑dnevnega izpolnitvenega roka do plačila (III. točka izreka). Odločilo je, da je zavezanec za plačilo sodne takse toženka do dveh tretjin (IV. točka izreka).
+
+2. Zoper ugodilni del navedene sodbe se pritožuje toženka in navaja, da je sodišče prve stopnje odstopilo od sodne prakse, da je delavec upravičen do povračila potnih stroškov v višini mesečne vozovnice, kar je pritožbeno sodišče odločilo tudi v istovrstni zadevi Pdp 21/2022. Tožnik je upravičen do nadomestila za prevoz v višini stroška mesečne vozovnice in ne do nadomestila v višini seštevka posameznih dnevnih vozovnic. To velja še toliko bolj, ker tožnik ni dokazal, da bi se sploh vozil na delo in z dela z javnim prevozom, da bi dejansko plačal ceno posamezne vožnje. Opozarja na kršitev načela ekonomičnosti postopka, ker sodišče prve stopnje kljub njenemu predlogu ni združilo istovrstnih postopkov glede plačila razlike v potnih stroških, čeprav gre za enako pravno in dejansko podlago. Poudarja, da je tožniku že plačala nadomestilo za prevoz v višini stroška subvencionirane mesečne vozovnice. Pritožbenemu sodišča predlaga, da sodbo spremeni, tako da tožbeni zahtevek zavrne. Priglaša stroške pritožbe.
+
+3. V odgovoru na pritožbo tožnik prereka toženkine navedbe in pritožbenemu sodišču predlaga, da pritožbo zavrne kot neutemeljeno in potrdi izpodbijani del sodbe sodišča prve stopnje.
+
+4. Pritožba ni utemeljena.
+
+5. Pritožbeno sodišče je izpodbijani del sodbe preizkusilo v mejah razlogov, navedenih v pritožbi. V skladu z določbo drugega odstavka 350. člena Zakona o pravdnem postopku (ZPP; Ur. l. RS, št. 26/99 s spremembami) je po uradni dolžnosti pazilo na bistvene kršitve določb postopka, navedene v tej določbi, in na pravilno uporabo materialnega prava. Pri tem preizkusu je ugotovilo, da sodišče prve stopnje ni storilo bistvenih kršitev določb postopka, na katere pazi po uradni dolžnosti, in da je sprejelo materialnopravno pravilno odločitev.
+
+6. Neutemeljen je pritožbeni očitek kršitve načela ekonomičnosti postopka, ker sodišče prve stopnje kljub toženkinemu predlogu ni združilo obravnavanega postopka z drugimi istovrstnimi postopki. V skladu s prvim odstavkom 300. člena ZPP se lahko v primeru, ko teče pred istim sodiščem več pravd, v katerih je ista oseba nasprotnik raznih tožnikov ali raznih tožencev, vse te pravde s sklepom senata združijo za skupno obravnavanje, če se s tem pospeši obravnavanje ali zmanjšajo stroški. ZPP torej sodišče zgolj pooblašča, da več pravd lahko združi v skupno obravnavanje, ne določa pa, da to mora storiti. Odločitev je stvar formalnega procesnega vodstva, ki je v rokah sodišča in pri tem ni vezano na tovrstne predloge strank. Četudi sodišče prve stopnje pravd ni združilo, to nima za posledico bistvene kršitve določb pravdnega postopka (prim. sodba VSRS VIII Ips 237/2017).
+
+7. Toženka se v pritožbi neutemeljeno zavzema za presojo, da je tožnik upravičen do povračila stroškov prevoza na delo in z dela v višini mesečne vozovnice, in ne v višini seštevka posameznih dnevnih vozovnic. Podjetniška kolektivna pogodba v 130. členu v zvezi s povračilom stroškov prevoza na delo in z dela napotuje na poseben pravilnik toženke, tj. Pravilnik o povračilu stroškov v zvezi z delom z dne 20. 2. 2020, ki ga je sodišče prve stopnje pravilno štelo kot podlago za odločitev o tožbenem zahtevku. Pravilnik ločuje med povračilom stroškov prevoza v višini dnevne vozovnice v primestnem ali medkrajevnem prometu (65. člen Pravilnika) ter povračilom stroškov prevoza v višini mesečne vozovnice v mestnem prometu in podaljšanih linijah mestnega potniškega prometa (68. člen Pravilnika). Glede na to, da toženka v postopku pred sodiščem prve stopnje ni prerekala tovrstne ureditve, ter ob nespornem dejstvu, da se tožnik na delo in z dela vozi iz kraja oziroma na razdalji, ki sodi v primestni oziroma medkrajevni promet, pritožbeno sodišče soglaša s pravilnim zaključkom sodišča prve stopnje, da je na podlagi določb Pravilnika upravičen do povračila stroškov prevoza na delo in z dela v višini dnevnih vozovnic, in sicer za število dni prisotnosti na delu, kot izhaja iz priloženih plačilnih list, pri čemer toženka v pritožbi sami višini prisojenih zneskov ne ugovarja. Pritožbeni očitek, da je sodišče prve stopnje brez podlage odstopilo od sodne prakse (sodbe VDSS Pdp 21/2022), da je delavec upravičen do povračila potnih stroškov v višini stroška mesečne vozovnice, zato ni utemeljen.
+
+8. Določbe toženkinega Pravilnika je treba upoštevati kot določbe o merilu za povrnitev stroškov prevoza na delo in z dela, torej gre za tehnični predpis, kako se izračunava povračilo stroškov prevoza na delo in z dela, in ne za povračilo dejanskih stroškov z javnim prevozom, zato jih ni mogoče razumeti tako, da bi moral tožnik dejansko uporabljati javni prevoz in v zvezi s tem predložiti dokazila. Glede na navedeno je nebistvena pritožbena navedba, da tožnik sploh ni dokazal, da bi se sploh vozil na delo z javnim prevozom in plačal dnevno vozovnico.
+
+9. Glede na obrazloženo je toženka tožniku v vtoževanem obdobju neutemeljeno izplačevala stroške prevoza na delo in z dela v višini mesečne vozovnice, namesto v višini dnevnih vozovnic, zato za odločitev niso bistvene pritožbene navedbe o subvencionirani ceni mesečne vozovnice in se pritožbeno sodišče do njih ne opredeljuje (prvi odstavek 360. člena ZPP).
+
+10. Ker s pritožbo uveljavljani razlogi niso podani, niti niso podani razlogi, na katere pritožbeno sodišče pazi po uradni dolžnosti, je pritožbo kot neutemeljeno zavrnilo in potrdilo izpodbijani del sodbe sodišča prve stopnje (353. člen ZPP).
+
+11. Toženka s pritožbo ni uspela, zato sama krije svoje stroške pritožbe (prvi odstavek 156. člena ZPP).
