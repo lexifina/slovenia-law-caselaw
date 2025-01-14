@@ -1,0 +1,67 @@
+---
+court: "Višje sodišče v Celju"
+date: 2025-01-14
+number: "VSC Sodba PRp 180/2024"
+url: "https://www.sodnapraksa.si/dokument/viso/7014451"
+source: "sodnapraksa.si, zbirka sodne prakse Vrhovnega sodišča RS, baza VISO"
+ecli: "ECLI:SI:VSCE:2025:PRP.180.2024"
+department: "Kazenski oddelek"
+panel: "Jožica Arh Petkovič (preds.), Branko Aubreht (poroč.), Barbara Žumer Kunc"
+registry: "VSC00088316"
+published: "2026-09-21"
+areas: ["PREKRŠKI", "PREKRŠKOVNO PROCESNO PRAVO"]
+keywords: ["vožnja brez veljavnega vozniškega dovoljenja", "odklon preizkusa alkoholiziranosti", "dokazna ocena"]
+legislation: ["ZPrCP člen 107, 107/12", "ZVoz-1 člen 56, 56/8"]
+---
+
+# Višje sodišče v Celju, VSC Sodba PRp 180/2024
+
+## Jedro
+
+Prepričljivosti te dokazne ocene pa pritožba ne more izpodbiti z izpostavljanjem, da iz dokazov ne izhaja, da bi priča C. C. kot voznika videla ravno obdolženca, saj je glede na razloge izpodbijane sodbe izpostavljena priča navedeno potrdila z izpovedjo, da se je ves čas peljala za voznikom ter da je iz vozila na voznikovi strani ravno ob prihodu policistov izstopila oseba, s katero sta policista izvedla nadaljnji postopek, t.j obdolženi. Prav tako pa pravilnosti ugotovljenega dejanskega stanja pritožba ne more ovreči s trditvijo, da je priča A. A. potrdila, da je vozila ona, saj je ocena njene izpovedi kot neverodostojne po sodišču prve stopnje razumna in prepričljiva, ker iz razlogov izpodbijane sodbe izhaja, da ne le, da njeno pričanje ni skladno s pričanji policistov in priče C. C. ter listinskimi dokazi v spisu, njeno pričanje ni skladno niti z izpovedjo obdolženca, saj sta glede poti vožnje osebnega vozila po vrnitvi v Celje izpovedovala drugače.
+
+## Izrek
+
+Pritožba se zavrne kot neutemeljena in se izpodbijana sodba potrdi.
+
+## Obrazložitev
+
+1. Sodišče prve stopnje je z v uvodu navedeno sodbo obdolženca spoznalo za odgovornega storitve prekrška po osmem odstavku 56. člena v zvezi s 3. točko prvega odstavka 56. člena ZVoz-1 in prekrška po dvanajstem odstavku 107. člena ZPrCP, mu za storjena prekrška določilo globo 500,00 EUR in 1.200,00 EUR, nato pa izreklo enotno sankcijo - globo v višini 1.700,00 EUR, v globo vštelo čas pridržanja tako, da je v globo vštelo 20,00 EUR in odločilo, da mora obdolženec plačati preostali znesek globe v višini 1.680,00 EUR, zavrnilo je predlagateljev predlog za odvzem motornega vozila lastnici ter odločilo, da je obdolženec dolžan plačati stroške postopka o prekršku, in sicer sodno takso v višini 170,00 EUR ter do sedaj znane stroške postopka o prekršku v skupnem znesku 148,23 EUR, pri čemer je globo dolžan plačati v roku 30 dni po pravnomočnosti sodbe, sodno takso pa v roku 15 dni po pravnomočnosti sodbe. Postopek o prekršku zoper obdolženca zaradi prekrška po prvem odstavku 22. člena ZJRM-1 je na podlagi 5. točke prvega odstavka 136. člena ZP-1 ustavilo ter pri tem odločilo, da ker se stroški ustavljenega postopka ne dajo izločiti iz skupnih stroškov, jih tudi v tem delu nosi obdolženec.
+
+2. Zoper tako odločitev se pritožuje obdolženec iz vseh pritožbenih razlogov po 154. členu Zakona o prekrških (ZP-1). Predlaga ugoditev pritožbi, razveljavitev izpodbijane sodbe ter vrnitev zadeve sodišču prve stopnje v novo odločanje oziroma podredno, da se postopek o prekršku zoper obdolženca ustavi.
+
+3. Pritožba ni utemeljena.
+
+4. V predmetni zadevi je obdolženec dne 29. 1. 2024 vložil pravočasno vsebinsko napoved pritožbe, po vročitvi sodbe sodišča prve stopnje z obrazložitvijo, pa je dne 28. 3. 2024 vložil pritožbo, vendar prepozno. Sodišče prve stopnje je navedeno pritožbo s sklepom PR 807/2023 z dne 26. 4. 2024 zavrglo, vendar je pritožbeno sodišče s sklepom PRp 113/2024 z dne 11. 9. 2024 odločitev sodišča prve stopnje razveljavilo ter zadevo vrnilo sodišču prve stopnje v nadaljnji postopek, saj kasneje vložena prepozna pritožba ne predstavlja ovire za vsebinsko obravnavo napovedi pritožbe, ki vsebuje vse elemente pritožbe.
+
+Sodišče prve stopnje je s sklepom PR 807/2023 z dne 16. 10. 2024 razveljavilo klavzulo pravnomočnosti in izvršljivosti sodbe PR 807/2023 z dne 8. 1. 2024 ter v pritožbeno obravnavo predložilo pravočasno vsebinsko napoved pritožbe obdolženca z dne 29. 1. 2024.
+
+5. Z obdolžilnim predlogom je prekrškovni organ obdolžencu očital, da je dne 24. 7. 2023 ob 17.48 uri vozil osebni avtomobil v naselju Zagrad, kljub temu, da ni imel veljavnega vozniškega dovoljenja "B" kategorije, v katero spada vozilo, ki ga je vozil, saj ne poseduje veljavnega vozniškega dovoljenja (prekršek po osmem odstavku v zvezi s 3. točko prvega odstavka 56. člena ZVoz-1) ter da je v istih krajevnih in časovnih okoliščinah odklonil preizkus alkoholiziranosti z indikatorjem alkohola v izdihanem zraku, ki mu ga je odredil policist zaradi ugotovitve, ali je imel kot udeleženec cestnega prometa v organizmu več alkohola, kot je dovoljeno (prekršek po dvanajstem odstavku v zvezi s prvim in tretjim odstavkom 107. člena ZPrCP).
+
+6. V postopku pred sodiščem prve stopnje se je obdolženec branil s trditvami, da je v očitanem času ni bil udeležen v cestnem prometu, saj je vozila A. A., ki je osebno vozilo parkirala na parkirišču stanovanjske hiše, policisti pa so prišli, ko je bilo vozilo že parkirano in motor ugasnjen ter postopek izvedli na zasebnem zemljišču. Pri tem so želeli, da alkotest opravi obdolženec, zato ga je opravil kar 4 krat in je vedno pokazal 0,00.
+
+Zaključek, da je obdolžencu storitev prekrškov dokazana tako v objektivnem kot subjektivnem smislu, je sodišče prve stopnje vezalo na dejstva, ki jih je ugotovilo na podlagi izpovedbe policista Č. Č., policista B. B., priče C. C. ter listinskih dokazov (zlasti zapisnika o preizkusu alkoholiziranosti z dne 24. 7. 2023 in poročila dežurnega policista z dne 10. 11. 2023), pri čemer je zaslišalo tudi obdolženca ter pričo A. A.. V posledici dokazne ocene tako izvedenih dokazov je z gotovostjo ugotovilo in prepričljivo obrazložilo, da je obdolženec vozil osebno vozilo, oziroma da je bil obdolženec tisti, ki je pri trgovini Dipo sedel za volan, da je bil obdolženec sam v vozilu, da je po tem, ko ga je parkiral, izstopil iz vozila na voznikovi strani, da je bil očitno pod vplivom alkohola, saj se je držal za vrata in opotekal, ko je izstopil iz vozila, da je odrejeni preizkus alkoholiziranosti odklonil ter da v času prekrška ni imel veljavnega vozniškega dovoljenja "B" kategorije.
+
+7. Ob navedenem pritožba neutemeljeno zatrjuje, da je sodišče prve stopnje odločilna dejstva ugotovilo le na podlagi izpovedbe policistov.
+
+Ob tem, ko je sodišče zaslišalo tako obdolženca, kot tudi z njegove strani predlagano pričo A. A, obdolženca obveščalo in ga tudi povabilo k nadaljnjim procesnim dejanjem, je neutemeljena (sicer pavšalno) zatrjevana kršitev 90. člena ZP-1 ter sklicevanje na odločbe VS RS IV Ips 63/2014, VS RS IV Ips 39/2015 ter VS RS IV Ips 106/2012, saj so bile obdolžencu dane zadostne možnosti, da je lahko zavzel stališče tako glede dejanskih, kot glede pravnih vidikov nanj naslovljenih očitkov. Ker je ob obrazloženem kontradiktornost postopka pred sodiščem prve stopnje obdolžencu bila zagotovljena, pa pritožnik s sklicevanjem na primere Milenović proti Sloveniji, Perak proti Sloveniji, Gaspari proti Sloveniji in Kariž proti Sloveniji ne more izpodbiti zakonitosti napadene odločitve sodišča prve stopnje.
+
+8. Dokazno oceno sodišča prve stopnje obdolženec izpodbija z vztrajanjem pri svojem opisu dogodka kritičnega dne1 ter z izpostavljanjem, da iz dokazov ne izhaja, da bi priča C. C. kot voznika videla ravno obdolženca.
+
+Ko iz razlogov sodišča prve stopnje izhaja, (-) da je priča C. C., ki je poklicala dežurnega policista na Policijsko postajo Celje in prijavila, da se je pred trgovino Dipo v vozilo usedel in odpeljal starejši, vidno vinjeni gospod, prepričljivo in verodostojno izpovedala, da se je od trgovine Dipo vozil za tem voznikom, spremljal njegovo gibanje in sporočal lokacijo do prihoda policistov, da je obdolženec bil sam v vozilu in je iz njega ob prihodu policistov izstopil na voznikovi strani, pri tem pa se je držal za vrata in opotekal, (-) da sta policista B. B. in Č. Č. skladno izpovedala, da sta voznika dohitela tik pred prihodom domov, da sta parkirala za njim, da je bil obdolženec v vozilu sam, da je ob njunem prihodu izstopil iz vozila, naknadno pa je na kraj prekrška prišla neka ženska ter (-) da iz vsebine zapisnika o preizkusu alkoholiziranosti z dne 24. 7. 2023 izhaja, da je obdolženi odklonil preizkus alkoholiziranosti, zapisnik pa je podpisal brez pripomb, iz seznama veljavnih listin pa, da obdolženi nima veljavnega vozniškega dovoljenja, je razumen in prepričljiv tudi zaključek sodišča prve stopnje, da je v kritičnem času v cestnem prometu bil udeležen obdolženi in ne A. A., da obdolženi v času prekrška ni imel veljavnega vozniškega dovoljenja ter da je obdolženi zakonito odrejen preizkus alkoholiziranosti odklonil.
+
+Prepričljivosti te dokazne ocene pa pritožba ne more izpodbiti z izpostavljanjem, da iz dokazov ne izhaja, da bi priča C. C. kot voznika videla ravno obdolženca, saj je glede na razloge izpodbijane sodbe izpostavljena priča navedeno potrdila z izpovedjo, da se je ves čas peljala za voznikom ter da je iz vozila na voznikovi strani ravno ob prihodu policistov izstopila oseba, s katero sta policista izvedla nadaljnji postopek, t.j obdolženi. Prav tako pa pravilnosti ugotovljenega dejanskega stanja pritožba ne more ovreči s trditvijo, da je priča A. A. potrdila, da je vozila ona, saj je ocena njene izpovedi kot neverodostojne po sodišču prve stopnje razumna in prepričljiva, ker iz razlogov izpodbijane sodbe izhaja, da ne le, da njeno pričanje ni skladno s pričanji policistov in priče C. C. ter listinskimi dokazi v spisu, njeno pričanje ni skladno niti z izpovedjo obdolženca, saj sta glede poti vožnje osebnega vozila po vrnitvi v Celje izpovedovala drugače. Tako bi naj priča A. A. izpovedala, da je svoje vozilo parkirala pri trgovini Dipo, šla po opravkih, nato pa pobrala obdolženca nasproti Barke, obdolženi pa naj bi izpovedal, da sta parkirala pri Tkanini, šla po opravkih, nato pa ga je pobrala pri Barki. Glede na po sodišču druge stopnje potrjeno dokazno oceno sodišča prve stopnje, pa obdolženi neutemeljeno vztraja tudi, da je opravil preizkus alkoholiziranosti (kar 4 krat) ter da je le ta pokazal rezultat 0,00.
+
+9. Ob pravilnih ugotovitvah, da so obdolžencu na zakonit način dokazani vsi objektivni zakonski znaki očitanih prekrškov, je sodišče prve stopnje obdolžencu utemeljeno očitalo tudi subjektivne znake teh prekrškov, konkretno pri prekršku po 56/8 ZPrCP ravnanje z direktnim naklepom, saj tudi pritožbeno sodišče ne dvomi v to, da se je obdolženec zagotovo zavedal svojega ravnanja in ga je hotel storiti, ko je brez veljavnega vozniškega dovoljenja sedel za volan in bil kot voznik udeležen v cestnem prometu, pri prekršku po 107/12 ZPrCP pa ravnanje z eventualnim naklepom, saj je bil seznanjen s tem, da odklonitev strokovnega pregleda predstavlja prekršek, torej se je zavedal, da lahko stori dejanje, pa je v to (morebitni nastanek prepovedane posledica) privolil (eventualni naklep).
+
+Pri tem se pritožba neutemeljeno zavzema, da bi policista morala obdolžencu odrediti strokovni pregled, saj iz določbe 107. člena ZPrCP to ne izhaja. Glede na tretji odstavek 107. člena ZPrCP namreč v primeru odklonitve preizkusa alkoholiziranosti z indikatorjem alkohola policist vozniku prepove nadaljnjo vožnjo, vozniku motornega vozila pa tudi začasno odvzame vozniško dovoljenje. Le če zaradi zdravstvenega stanja ali zaradi drugega, s tem povezanega objektivnega vzroka, udeleženec cestnega prometa ne more opraviti preizkusa, če udeleženec cestnega prometa ne opravi odrejenega preizkusa po navodilih proizvajalca ali če se oporeka rezultatu preizkusa z indikatorjem alkohola, mu policist odredi strokovni pregled.
+
+10. Pritožba z izpostavljanjem, da izrečena sankcija posega v obdolženčev ekonomski in socialni položaj, ne more biti uspešna, saj to na pravilnost izrečene sankcije ne vpliva. Kot pa je obdolžencu pojasnilo že sodišče prve stopnje v 22. točki obrazložitve lahko po poteku roka za plačilo globe in stroškov postopka pri Finančni upravi Republike Slovenije predlaga obročno plačilo globe in stroškov postopka oziroma najkasneje do roka za plačilo sodišču predlaga, da se globa in stroški nadomestijo z delom v splošno korist.
+
+11. Iz teh razlogov je bilo potrebno pritožbo obdolženca, ki je v celoti neutemeljena, zavrniti (določba tretjega odstavka člena 163 ZP-1) in v odsotnosti kršitev, na katere pritožbeno sodišče vselej pazi uradoma (člen 159 ZP-1), izpodbijano sodbo potrditi.
+
+12. Glede na podatke spisa je bil obdolženec s sklepom PR 807/2023 z dne 26. 4. 2024 (l. št. 116-117 spisa) oproščen plačila sodnih taks v tem postopku, zato tudi v pritožbenem postopku zanj obveznost plačila sodne takse ni nastala.
+
+-------------------------------
+
+1 In sicer, da ga je A. A. že zjutraj odpeljala v Dramlje, kjer je pomagal prijatelju, nato pa je prišla ponj ter ga odpeljala v Celje, kjer je osebno vozilo parkirala pri Tkanini, oba sta odšla po opravkih, nato pa se dobila pri vozilu nakar ga je A. A. odpeljala domov v Zagrad. Ko je A. A. odnesla stvari iz avta proti hiši, je on ostal pri vozilu ter jo čakal, da mu pomaga odpreti prtljažnik, v tem času pa so se pripeljali policisti, ki so želeli, da opravi alkotest. Le ta je bil opravljen 4 krat in vsakič je pokazal rezultat 0,00.
