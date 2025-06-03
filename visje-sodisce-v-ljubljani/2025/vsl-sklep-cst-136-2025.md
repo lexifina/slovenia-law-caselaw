@@ -1,0 +1,53 @@
+---
+court: "Višje sodišče v Ljubljani"
+date: 2025-06-03
+number: "VSL Sklep Cst 136/2025"
+url: "https://www.sodnapraksa.si/dokument/viso/6980283"
+source: "sodnapraksa.si, zbirka sodne prakse Vrhovnega sodišča RS, baza VISO"
+ecli: "ECLI:SI:VSLJ:2025:CST.136.2025"
+department: "Gospodarski oddelek"
+panel: "Andreja Strmčnik Izak (preds.), mag. Polona Mlakar Adam (poroč.), Mateja Levstek"
+registry: "VSL00085605"
+published: "2025-07-11"
+areas: ["CIVILNO PROCESNO PRAVO", "STEČAJNO PRAVO"]
+keywords: ["postopek osebnega stečaja", "odpust obveznosti", "pogoji za odpust obveznosti", "ugovor proti odpustu obveznosti", "zloraba pravice do odpusta obveznosti", "pravočasno navajanje dejstev"]
+legislation: ["ZFPPIPP člen 399, 399/2-1, 400, 400/3, 403, 403/1-1, 404, 407, 407/4"]
+---
+
+# Višje sodišče v Ljubljani, VSL Sklep Cst 136/2025
+
+## Jedro
+
+Pri odločanju o odpustu obveznosti sodišče po uradni dolžnosti ne ugotavlja, ali dolžnik s predlogom za odpust obveznosti zlorablja pravico do odpusta obveznosti (tretji odstavek 400. člena ZFPPIPP). O tem odloča samo, če upnik ali upravitelj z ugovorom uveljavlja, da ni pogojev za odpust obveznosti, ker obstaja ovira za odpust obveznosti iz tretjega odstavka 399. člena ZFPPIPP (1. točka prvega odstavka 403. člena ZFPPIPP). V primeru, ko sodišče po poteku preizkusnega roka ugotovi, da ugovor proti odpustu obveznosti ni bil vložen, mora pred odločitvijo o odpustu obveznosti po uradni dolžnosti preveriti le, ali pri dolžniku obstaja ovira za odpust obveznosti iz 1. točke drugega odstavka 399. člena ZFPPIPP (četrti odstavek 407. člena ZFPPIPP).
+
+Pritožnica v pritožbi sicer obširno opisuje dolžnikova ravnanja, s katerimi utemeljuje zlorabo pravice do odpusta obveznosti in s tem obstoj ovire za odpust obveznosti iz 399. člena ZFPPIPP. Vendar bi dejstva, ki jih zatrjuje, utegnila biti pomembna, če bi jih uveljavljala pravočasno, to je, če bi pravočasno vložila ugovor proti odpustu obveznosti (1. točka prvega odstavka 403. člena ZFPPIPP v zvezi s 404. členom ZFPPIPP). Sodišče prve stopnje bi v tem primeru izpodbijani sklep smelo izdati šele po pravnomočno zavrženem ali zavrnjenem ugovoru (2. točka prvega odstavka 407. člena ZFPPIPP).
+
+## Izrek
+
+I. Pritožba se zavrne in se izpodbijani sklep potrdi.
+
+II. Upnica sama nosi svoje pritožbene stroške.
+
+## Obrazložitev
+
+1. Sodišče prve stopnje je z izpodbijanim sklepom odločilo, da se stečajnemu dolžniku odpustijo obveznosti (I. točka izreka), da odpust učinkuje za vse terjatve upnikov do stečajnega dolžnika, ki so nastale do 18. 1. 2024, razen za terjatve iz drugega odstavka 408. člena Zakona o finančnem poslovanju, postopkih zaradi insolventnosti in prisilnem prenehanju – ZFPPIPP (II. točka izreka), da s pravnomočnostjo tega sklepa preneha upnikova pravica sodno uveljavljati plačilo terjatve iz II. točke izreka v delu, v katerem do pravnomočnosti tega sklepa ni bila plačana, razen terjatev, ki se lahko plačajo iz premoženja stečajnega dolžnika, ki spada v stečajno maso v tem postopku osebnega stečaja, v skladu s 410. členom ZFPPIPP.
+
+2. Zoper navedeni sklep se je upnica pravočasno pritožila in višjemu sodišču predlagala, da izpodbijani sklep razveljavi in predlog za odpust obveznosti zavrne. Priglasila je pritožbene stroške.
+
+3. Stečajna upraviteljica je v odgovoru na pritožbo višjemu sodišču predlagala, da pritožbo kot neutemeljeno zavrne.
+
+4. Stečajni dolžnik je v laičnem odgovoru na pritožbo vse pritožbene očitke prerekal in zavrnil kot neresnične.
+
+5. Pritožba ni utemeljena.
+
+6. Sodišče prve stopnje je ugotovilo: 1. da v postopku ni bil vložen ugovor proti odpustu obveznosti (1. točka prvega odstavka 407. člena ZFPPIPP); 2. da ne obstoji ovira za odpust obveznosti iz 1. točke drugega odstavka 399. člena ZFPPIPP (četrti odstavek 407. člena ZFPPIPP). Ta pravno pomembna dejstva pritožbeno niso v ničemer izpodbijana.
+
+7. Pri odločanju o odpustu obveznosti sodišče po uradni dolžnosti ne ugotavlja, ali dolžnik s predlogom za odpust obveznosti zlorablja pravico do odpusta obveznosti (tretji odstavek 400. člena ZFPPIPP). O tem odloča samo, če upnik ali upravitelj z ugovorom uveljavlja, da ni pogojev za odpust obveznosti, ker obstaja ovira za odpust obveznosti iz tretjega odstavka 399. člena ZFPPIPP (1. točka prvega odstavka 403. člena ZFPPIPP). V primeru, ko sodišče po poteku preizkusnega roka ugotovi, da ugovor proti odpustu obveznosti ni bil vložen, mora pred odločitvijo o odpustu obveznosti po uradni dolžnosti preveriti le, ali pri dolžniku obstaja ovira za odpust obveznosti iz 1. točke drugega odstavka 399. člena ZFPPIPP (četrti odstavek 407. člena ZFPPIPP). Gre za oviro, ki obstaja, če je bil stečajni dolžnik pravnomočno obsojen za kaznivo dejanje proti premoženju ali gospodarstvu, pa ta obsodba do poteka preizkusnega obdobja še ni izbrisana iz kazenske evidence ali če se do poteka preizkusnega obdobja še ne izpolnijo pogoji za njen izbris na podlagi zakonske rehabilitacije.
+
+8. Pritožnica v pritožbi sicer obširno opisuje dolžnikova ravnanja, s katerimi utemeljuje zlorabo pravice do odpusta obveznosti in s tem obstoj ovire za odpust obveznosti iz 399. člena ZFPPIPP. Vendar bi dejstva, ki jih zatrjuje, utegnila biti pomembna, če bi jih uveljavljala pravočasno, to je, če bi pravočasno vložila ugovor proti odpustu obveznosti (1. točka prvega odstavka 403. člena ZFPPIPP v zvezi s 404. členom ZFPPIPP). Sodišče prve stopnje bi v tem primeru izpodbijani sklep smelo izdati šele po pravnomočno zavrženem ali zavrnjenem ugovoru (2. točka prvega odstavka 407. člena ZFPPIPP). Ker v obravnavani zadevi ugovor proti odpustu obveznosti ni bil vložen (1. točka prvega odstavka 407. člena ZFPPIPP), je odločitev sodišča prve stopnje pravilna.
+
+9. Ker niso podani niti pritožbeni razlogi niti razlogi, na katere višje sodišče pazi po uradni dolžnosti (drugi odstavek 350. člena Zakona o pravdnem postopku – ZPP v zvezi s 366. členom ZPP in prvim odstavkom 121. člena ZFPPIPP), je višje sodišče pritožbo kot neutemeljeno zavrnilo in sklep sodišča prve stopnje potrdilo (2. točka 365. člena ZPP v zvezi s prvim odstavkom 121. člena ZFPPIPP).
+
+10. Vsak upnik mora sam pokriti svoje stroške udeležbe v postopku zaradi insolventnosti (129. člen ZFPPIPP). Ker upnica s pritožbo ni uspela, tudi glede na pritožbeni uspeh do povračila stroškov ni upravičena (prvi odstavek 154. člena ZPP v zvezi s prvim odstavkom 121. člena ZFPPIPP).
+
+Ta pisni odpravek se ujema z elektronskim izvirnikom sklepa.
