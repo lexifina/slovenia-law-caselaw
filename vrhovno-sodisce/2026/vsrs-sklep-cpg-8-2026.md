@@ -1,0 +1,71 @@
+---
+court: "Vrhovno sodišče Republike Slovenije"
+date: 2026-09-15
+number: "VSRS Sklep Cpg 8/2026"
+url: "https://www.sodnapraksa.si/dokument/vsrs/9032690"
+source: "sodnapraksa.si, zbirka sodne prakse Vrhovnega sodišča RS, baza VSRS"
+ecli: "ECLI:SI:VSRS:2026:CPG.8.2026"
+department: "Gospodarski oddelek"
+panel: "Maja Jurak (preds.), Magda Teppey (poroč.), dr. Damjan Orož"
+registry: "VSRS00096828"
+published: "2026-10-28"
+areas: ["CIVILNO PROCESNO PRAVO", "MEDNARODNO ZASEBNO PRAVO"]
+keywords: ["priznanje tuje sodne odločbe", "pravno nasledstvo", "identiteta med nasprotnim udeležencem in nosilcem obveznosti v postopku pred tujim sodiščem", "prehod obveznosti", "zavrnitev predloga"]
+legislation: ["ZIZ člen 24, 24/1, 24/2"]
+---
+
+# Vrhovno sodišče Republike Slovenije, VSRS Sklep Cpg 8/2026
+
+## Jedro
+
+Predlagatelj ni izkazal prehoda obveznosti iz hrvaške sodbe od družbe A., ki je bila stranka postopka, v katerem je bila izdana sodba, katere priznanje zahteva v tem postopku, na nasprotnega udeleženca v skladu z zahtevo iz prvega v zvezi z drugim odstavkom 24. člena ZIZ. To predpostavko oziroma okoliščino bi moral najprej ustrezno izkazati. Ker tega ni storil, je posledično njegov predlog za priznanje hrvaške sodbe vsebinsko pomanjkljiv in ga je zato treba že iz tega razloga zavrniti.
+
+## Izrek
+
+Pritožba se zavrne in se izpodbijani sklep senata sodišča prve stopnje I R 60/2024 z dne 22. 1. 2026 potrdi.
+
+Predlagatelj je dolžan v 15 dneh od vročitve tega sklepa povrniti nasprotnemu udeležencu njegove stroške pritožbenega postopka v znesku 1.633,82 EUR z zakonskimi zamudnimi obrestmi, ki tečejo od prvega naslednjega dne po izteku roka za izpolnitev obveznosti, določenega v tej točki izreka, do plačila.
+
+## Obrazložitev
+
+Okrožno sodišče v Ljubljani je z izpodbijanim sklepom ugodilo ugovoru nasprotnega udeleženca, sklep sodišča prve stopnje I R 60/2024-11 z dne 12. 2. 2025 razveljavilo in zavrnilo predlog za priznanje sodbe Gospodarskega sodišča v Varaždinu, Republika Hrvaška, opr. št. V P 2608/91-27 z dne 17. 6. 1997 (v nadaljevanju hrvaška sodba). Presodilo je, da bi priznanje hrvaške sodbe nasprotovalo pravnemu redu Republike Slovenije (6. točka prvega odstavka 21. člena pogodbe, sklenjene med Republiko Slovenijo in Republiko Hrvaško, ki je bila ratificirana z Zakonom o ratifikaciji Pogodbe med Republiko Slovenijo in Republiko Hrvaško o pravni pomoči v civilnih in kazenskih zadevah, v nadaljevanju Pogodba).
+
+Kot bistvene razloge je navedlo, da nasprotni udeleženec ni pravni naslednik obveznosti družbe A., p. o. Ljubljana (v nadaljevanju tudi A.) iz hrvaške sodbe. Pojasnilo je, da terjatev, ki je predmet hrvaške sodbe in katere nastanek datira v leti 1990 in 1991, skladno s tedaj veljavno slovensko zakonodajo (146. in 147. člen Zakona o prisilni poravnavi, stečaju in likvidaciji, v nadaljevanju ZPPSL) ni bila prenesena na nasprotnega udeleženca oziroma na njegovega pravnega prednika (družbo B.), zato po slovenskem pravu ni podana pasivna materialna legitimacija nasprotne udeleženke. Terjatve iz hrvaške sodbe predlagatelj ni prijavil v stečajni postopek nad družbo A., ki se je začel 18. 2. 1997, zato je terjatev v skladu s slovenskim pravom (ZPPSL in Zakonom o finančnem poslovanju, postopkih zaradi insolventnosti in prisilnem prenehanju, v nadaljevanju ZFPPIPP) prenehala. Družba A. na zadnjem naroku ni bila ustrezno zastopana po stečajnem upravitelju, kateremu hrvaško sodišče tudi ni vročalo hrvaške sodbe, zato gre za absolutno bistveno kršitev postopka po 11. točki 339. člena Zakona o pravdnem postopku (v nadaljevanju ZPP). Glede na navedeno je sklenilo, da bi priznanje hrvaške sodbe nasprotovalo pravnemu redu Republike Slovenije v smislu 6. točke prvega odstavka 21. člena Pogodbe.
+
+Zoper sklep senata sodišča prve stopnje vlaga predlagatelj pritožbo. Navaja, da je prvostopenjsko sodišče opravilo meritorni preizkus hrvaške sodbe, kar po Zakonu o mednarodnem zasebnem pravu in postopku (v nadaljevanju ZMZPP) ni dopustno. Preseglo je okvir postopka priznanja in je dejansko ponovno presojalo materialnopravne učinke hrvaške sodbe. Morebitne razlike v materialnem pravu, drugačna ureditev stečajnega prava ali vprašanja prehoda obveznosti ne pomenijo kršitve javnega reda. Gre za nedopustno ponovno presojanje materialnopravnih vprašanj oziroma za posredno revizijo pravnomočne sodbe tujega sodišča. Sodišče prve stopnje je prekoračilo meje odločanja, ponovno presojalo materialnopravna vprašanja, o katerih je že pravnomočno odločilo tuje sodišče in napačno uporabilo institut javnega reda. Predlaga, da Vrhovno sodišče izpodbijani sklep senata sodišča prve stopnje razveljavi in potrdi sklep Okrožnega sodišča v Ljubljani I R 60/2024 z dne 12. 2. 2025, s katerim je bila priznana pravna veljavnost hrvaške sodbe v Republiki Sloveniji. Zahteva tudi povrnitev stroškov pritožbenega postopka.
+
+Nasprotni udeleženec je v odgovoru na pritožbo predlagal njeno zavrnitev. Priglasil je stroške pritožbenega postopka.
+
+Pritožba ni utemeljena.
+
+Za utemeljenost predloga za priznanje tuje sodne odločbe mora obstajati identiteta med nasprotnim udeležencem in subjektom - nosilcem obveznosti v postopku pred tujim sodiščem. To pomeni, da kadar gre za priznanje tuje sodne odločbe, je lahko zavezanec v nepravdnem postopku samo oseba, zoper katero je tekel postopek, v katerem je bila izdana sodna odločba, katere priznanje se zahteva.1
+
+Vrhovno sodišče je že zavzelo stališče, da ni izključeno priznanje sodne odločbe zoper nasprotnega udeleženca, ki ni imel statusa stranke v postopku, v katerem je bila izdana sodna odločba, katere priznanje se zahteva.2 Okoliščino, da je obveznost prešla na nasprotnega udeleženca, tj. na osebo, ki v tuji sodni odločbi ni označena kot dolžnik, lahko predlagatelj postopka priznanja tuje sodne odločbe dokaže na načine, določene v 24. členu Zakona o izvršbi in zavarovanju (v nadaljevanju ZIZ). V skladu s to določbo mora določno označiti javno ali po zakonu overjeno listino, s katero lahko dokaže, da je bila obveznost prevzeta ali je na drug način prešla na nasprotnega udeleženca. Kadar to ni mogoče, se prehod obveznosti dokazuje s pravnomočno odločbo, izdano v pravdnem postopku (prvi v zvezi z drugim odstavkom 24. člena ZIZ).3
+
+V obravnavani zadevi je v uvodu hrvaške sodbe, katere priznanje se predlaga v tem postopku, kot tožnik označena "A." p.o. Ljubljana, ki ni nasprotni udeleženec tega postopka. Glede na to mora predlagatelj v predmetnem postopku priznanja hrvaške sodbe, upoštevaje v prejšnji točki pojasnjena že zavzeta stališča Vrhovnega sodišča, najprej v skladu s 24. členom ZIZ izkazati prehod obveznosti iz hrvaške sodbe od družbe A. na nasprotnega udeleženca. Pritožbeni ugovor v smislu, da je vprašanje, kdo je zavezanec za obveznost iz sodbe, katere priznanje se predlaga, vprašanje izvršljivosti sodbe oziroma materialnega prava in da bi se lahko takšna vprašanja presojala šele v izvršilnem postopku, zato ni utemeljen.
+
+Nasprotni udeleženec je v ugovoru opozoril, da ni pasivno legitimirana stranka tega postopka, saj ni pravna oseba, ki je stranka postopka v sodbi, katere priznanje se zahteva. Navedel je, da predlagatelj ni pojasnil pravno relevantne povezave med družbo A., p. o. Ljubljana in njim kot nasprotnim udeležencem. Opozoril je, da ni pravni naslednik obveznosti družbe A., p. o. Ljubljana in da posledično ni podana njegova stvarna pasivna legitimacija ter da je zato treba predlog v celoti zavrniti. Navedel je, da predlagatelj ni pojasnil, kako je obveznost po hrvaški sodbi prešla od A., p. o. Ljubljana nanj kot nasprotnega udeleženca tega postopka, kar predstavlja procesno predpostavko za vodenje tega postopka. Med drugim se je skliceval na Prodajno pogodbo o pridobitvi pravne osebe, sklenjeno v obliki notarskega zapisa, opr. št. SV 388/08 z dne 19. 6. 2008 (v nadaljevanju Prodajna pogodba), ki jo je tudi priložil, ter navedel, da je v tej pogodbi določeno, "da obveznosti, nastale do dneva prodaje, ki je na dan pravnomočnosti sklepa sodišča o izročitvi pravne osebe kupcu, ostanejo breme stečajne mase."
+
+Povzete ugovorne navedbe nasprotnega udeleženca se nanašajo na vprašanje, ali je na nasprotnega udeleženca (osebo, ki v hrvaški sodbi ni označena kot stranka) v tem primeru sploh prešla obveznost iz hrvaške sodbe, ki je predmet predmetnega postopka priznanja. Šele v primeru, da je odgovor na to vprašanje pritrdilen, pride v poštev nadaljnje ugotavljanje izpolnjevanja ostalih predpostavk, ki morajo biti v skladu s Pogodbo tudi izpolnjene za priznanje tuje sodne odločbe.
+
+V zvezi s temi ugovornimi navedbami je senat sodišča prve stopnje presodil, da terjatev, ki je predmet sodbe, katere priznanje se zahteva, skladno s takrat veljavno slovensko zakonodajo ni bila prenesena na nasprotnega udeleženca oziroma na njegovega pravnega prednika, ampak je ostala del stečajne mase po družbi A., ter da posledično po slovenskem pravu ni podana pasivna materialna legitimacija nasprotnega udeleženca, zato bi bilo priznanje hrvaške sodbe v nasprotju s pravnim redom Republike Slovenije v smislu 6. točke prvega odstavka 21. člena Pogodbe.
+
+Glede na navedeno je treba povzeto presojo senata sodišča prve stopnje razumeti v smislu, da nasprotni udeleženec ni pasivno legitimiran v predmetnem delibacijskem postopku in ne kot materialnopravni preizkus hrvaške sodbe, ki je predmet postopka priznanja. Ugovor pasivne materialne legitimacije, ki ga je podal nasprotni udeleženec, se namreč nanaša na predmetni postopek priznanja hrvaške sodbe in ne na postopek izdaje hrvaške sodbe, katere priznanje se zahteva v tem postopku. Zato pritožbeni očitek, da je senat prvostopenjskega sodišča opravil meritorni preizkus hrvaške sodbe in presojal materialnopravna vprašanja v zvezi s hrvaško sodbo, ni utemeljen.
+
+S tem v zvezi tudi Vrhovno sodišče ugotavlja, da pritožnica v odgovoru na ugovor, ki ga je vložila v postopku, niti v pritožbi ni izkazala, da je obveznost iz hrvaške sodbe, katere priznanje predlaga v tem postopku, v skladu z drugim v zvezi s prvim odstavkom 24. člena ZIZ prešla na nasprotnega udeleženca. Prav tako ni predložila javne ali po zakonu overjene listine, s katero lahko dokaže, da je obveznost prešla na nasprotnega udeleženca, niti ne pravnomočne odločbe, izdane v pravdnem postopku, s katero lahko dokaže prehod obveznosti na nasprotnega udeleženca. V zvezi s tem v pritožbi navaja le, da presoja sodišča prve stopnje, da nasprotni udeleženec ni pravni naslednik obveznosti družbe A., presega okvir postopka priznanja ter da je vprašanje, kdo je zavezanec za obveznost iz hrvaške sodbe, vprašanje izvršljivosti sodbe oziroma materialnega prava, kar bi se lahko presojalo šele v izvršilnem postopku. V pritožbi konkretizirano tudi ne izpodbija navedb nasprotnega udeleženca iz ugovora, da je pravni prednik nasprotnega udeleženca - družba B. pridobila poslovni delež v družbi A. na podlagi Prodajne pogodbe, iz katere izhaja, da obveznosti, nastale do dneva prodaje, ki je na dan pravnomočnosti sklepa sodišča o izročitvi pravne osebe kupcu, ostanejo breme stečajne mase.
+
+Iz navedenega izhaja, da predlagatelj ni izkazal prehoda obveznosti iz hrvaške sodbe od družbe A., p. o. Ljubljana, ki je bila stranka postopka, v katerem je bila izdana sodba, katere priznanje zahteva v tem postopku, na nasprotnega udeleženca v skladu z zahtevo iz prvega v zvezi z drugim odstavkom 24. člena ZIZ. To predpostavko oziroma okoliščino bi moral predlagatelj v obravnavanem primeru, kot prej pojasnjeno, najprej ustrezno izkazati. Ker, kot rečeno, tega ni storil, je posledično njegov predlog za priznanje hrvaške sodbe vsebinsko pomanjkljiv in ga je zato treba že iz tega razloga zavrniti.
+
+Ker je iz razloga, ki ga je Vrhovno sodišče pojasnilo v tem sklepu, odločitev senata sodišča prve stopnje o zavrnitvi predloga za priznanje hrvaške sodbe pravilna, je Vrhovno sodišče pritožbo kot neutemeljeno zavrnilo in potrdilo izpodbijani sklep senata sodišča prve stopnje (2. točka 365. člena v zvezi s 366. členom ZPP, oboje v zvezi s prvim odstavkom 23. člena Pogodbe v zvezi s 111. členom Zakona o mednarodnem zasebnem pravu in postopku - ZMZPP v zvezi z 42. členom Zakona o nepravdnem postopku, v nadaljevanju ZNP-1). Posledično se Vrhovno sodišče do preostalih pritožbenih navedb v zvezi z ostalimi razlogi izpodbijanega sklepa ni posebej opredeljevalo, ker za odločitev o pritožbi niso pomembne.
+
+Odločitev o stroških pritožbenega postopka temelji na prvem odstavku 165. člena, 154. in 155. členu ZPP v zvezi z 42. členom ZNP-1. Predlagatelj skladno z načelom uspeha sam nosi stroške pritožbenega postopka, nasprotnemu udeležencu pa mora povrniti njegove stroške pritožbenega postopka. Te je Vrhovno sodišče v skladu z veljavno Odvetniško tarifo (v nadaljevanju OT), ob upoštevanju vrednosti točke 0,60 EUR (prvi odstavek 13. člena OT) in vrednosti spornega predmeta, kot ga je opredelilo sodišče prve stopnje (347.579,50 EUR), odmerilo na 1.633,82 EUR (2200 točk za odgovor na pritožbo - tar. št. 31/7 OT, povečano za materialne izdatke 2 % do 1000 točk in 1 % nad 1000 točk, tj. 32 točk - tretji odstavek 11. člena OT, vse povečano za 22 % davek na dodano vrednost - drugi odstavek 12. člena OT). Te stroške je predlagatelj dolžan povrniti nasprotnemu udeležencu v roku 15 dni od vročitve tega sklepa, v primeru zamude z zakonskimi zamudnimi obrestmi, ki tečejo od prvega dne po poteku roka za njihovo prostovoljno plačilo (prvi odstavek 299. člena Obligacijskega zakonika - OZ). Vrhovno sodišče ni priznalo s strani nasprotnega udeleženca priglašenih 100 točk za sestanek s stranko in 100 točk za pregled dokumentacije, ker ne gre za samostojni storitvi, ampak za opravili, ki sta v neposredni zvezi s sestavo odgovora na pritožbo in sta že zajeti v priznani nagradi po tar. št. 31/7 OT.
+
+Sklep je bil sprejet soglasno (sedmi odstavek 324. člena ZPP).
+
+-------------------------------
+
+1 Sklepi Vrhovnega sodišča RS Cp 12/2007 z dne 30. 8. 2007, Cp 14/2008 z dne 9. 10. 2008, Cp 11/2012 z dne 23. 8. 2012, Cp 5/2014 z dne 28. 8. 2014.
+
+2 Sklepa Vrhovnega sodišča RS Cp 14/2008 z dne 9. 10. 2008 in Cp 11/2012 z dne 23. 8. 2012.
+
+3 Glej sklep Vrhovnega sodišča RS Cp 11/2012 z dne 23. 8. 2012. Glej tudi sklep Vrhovnega sodišča RS Cp 14/2008 z dne 9. 10. 2008.
