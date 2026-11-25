@@ -1,0 +1,1 @@
+Built by Lexifina's sicaselaw scripts: fetch.py reads the JSON search API behind sodnapraksa.si (backend/api/search/documents, databases VSRS, VISO, VDSS, UPRS, SEU) one month of decision dates at a time, 100 decisions per request, and converts the HTML to text; build.py writes one file and one commit per decision in decision-date order and leaves out protected cases.
